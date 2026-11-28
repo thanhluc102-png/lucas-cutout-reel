@@ -1,8 +1,8 @@
-- Dữ liệu rất mỏng (Score 3–6, Shares = 0 toàn bộ, gần như bài nào cũng đúng 1 comment) nên chỉ xem đây là xu hướng sơ bộ, chưa phải kết luận; mục tiêu số 1 là tạo ra lượt share đầu tiên.
-- Ưu tiên hook về rủi ro mất mát hoặc bị xâm phạm có hình ảnh cụ thể: laptop ướt vì mưa (6đ), người bên cạnh đọc trộm tin nhắn (5đ), balo rẻ làm xước laptop (4đ). Nỗi sợ "mất đồ, hỏng đồ, lộ riêng tư" hiệu quả hơn nỗi phiền "chậm, rối".
-- Hook nên có con số hoặc chi tiết đời thực ("2 cục", "3 ngày", "16 inch", "2 laptop"). Bản có số liệu cụ thể thường đạt 4đ, bản chung chung đạt 3đ.
-- Tránh các pain point nhàm, ai cũng nói: sạc chậm, dây cáp rối, pin tụt, pin dự phòng lỏng. Các hook này đều chỉ đạt 3đ.
-- Hook dài 1 câu, dưới khoảng 15 chữ, kết bằng câu hỏi gợi đồng cảm. Không nhồi tên sản phẩm, thông số, bảo hành hay giá vào hook; bản dài kiểu "Anker Nano 45W… 800.000đ" chỉ được 3đ.
-- Để kéo share, kết reel bằng lời gọi gắn với người thân, ví dụ "Tag đứa bạn hay để laptop dầm mưa" hoặc "Gửi cho người hay đi công tác". Để kéo comment, hỏi một câu dễ trả lời như "Bạn từng bị chưa?".
-- Đẩy nhóm sản phẩm balo chống nước, chống xước, chống trộm và miếng dán chống nhìn trộm. Giảm tần suất nhóm củ sạc, cáp, pin, vốn đã lặp lại nhiều mà tương tác thấp.
-- Mỗi lần chỉ thử một biến (kiểu hook, CTA hoặc sản phẩm) để đo được chính xác, tránh lặp lại cùng một pain point quá 2 lần.
+- **Ưu tiên hook "thiệt hại cụ thể cho đồ quý":** laptop ướt nhẹp khi mưa (Score 6), người lạ đọc trộm tin nhắn (5), balo rẻ làm xước laptop (4). Gọi đúng tên món đồ và hậu quả nhìn thấy được ("laptop ướt nhẹp") thay vì nói chung chung ("ướt hết đồ").
+- **Sản phẩm nên đẩy:** balo chống nước/chống sốc cho laptop, miếng dán/kính chống nhìn trộm. Phương án phụ là hook "gom gọn đồ" (2 cục thành 1, bớt 3 cục sạc, khỏi xách 2 túi), luôn đạt mức 4.
+- **Tránh hook than phiền nhỏ, quen thuộc:** dây rối, sạc chậm, pin tụt, rút thẻ thang máy, pin dự phòng lỏng. Nhóm này luôn chỉ đạt 3 vì người xem đã chai cảm xúc.
+- **Hook chỉ 1 câu, dưới 15 chữ.** Không nhồi thông số, giá hay bảo hành vào hook, vì kiểu hook dài liệt kê tính năng (Anker 45W) chỉ đạt 3. Để thông tin bán hàng xuống thân bài.
+- **Dùng tình huống có người thứ hai hoặc yếu tố bất ngờ** ("người bên cạnh…", "mưa tạt một trận") để tạo tò mò. Tránh câu hỏi tu từ mơ hồ như "Ba thiết bị mà vẫn phải kết nối lại?".
+- **Hạn chế lạm dụng 😤.** Emoji gắn với hình ảnh (👀, 🎒) cho kết quả tốt hơn.
+- **Cần gài thêm lời kêu gọi chia sẻ, vì Shares đang bằng 0 ở mọi video:** "Tag đứa bạn hay để laptop dầm mưa", "Gửi cho người hay ngồi xe buýt". Kèm câu hỏi chọn A/B để kéo bình luận.
+- **Lưu ý về độ tin cậy:** chênh lệch điểm còn rất nhỏ (3–6) nên các kết luận trên chỉ mang tính định hướng. Hãy A/B test lại các góc "laptop ướt" và "nhìn trộm màn hình" trước khi nhân rộng.
