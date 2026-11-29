@@ -1,8 +1,8 @@
-- **Ưu tiên hook "thiệt hại cụ thể cho đồ quý":** laptop ướt nhẹp khi mưa (Score 6), người lạ đọc trộm tin nhắn (5), balo rẻ làm xước laptop (4). Gọi đúng tên món đồ và hậu quả nhìn thấy được ("laptop ướt nhẹp") thay vì nói chung chung ("ướt hết đồ").
-- **Sản phẩm nên đẩy:** balo chống nước/chống sốc cho laptop, miếng dán/kính chống nhìn trộm. Phương án phụ là hook "gom gọn đồ" (2 cục thành 1, bớt 3 cục sạc, khỏi xách 2 túi), luôn đạt mức 4.
-- **Tránh hook than phiền nhỏ, quen thuộc:** dây rối, sạc chậm, pin tụt, rút thẻ thang máy, pin dự phòng lỏng. Nhóm này luôn chỉ đạt 3 vì người xem đã chai cảm xúc.
-- **Hook chỉ 1 câu, dưới 15 chữ.** Không nhồi thông số, giá hay bảo hành vào hook, vì kiểu hook dài liệt kê tính năng (Anker 45W) chỉ đạt 3. Để thông tin bán hàng xuống thân bài.
-- **Dùng tình huống có người thứ hai hoặc yếu tố bất ngờ** ("người bên cạnh…", "mưa tạt một trận") để tạo tò mò. Tránh câu hỏi tu từ mơ hồ như "Ba thiết bị mà vẫn phải kết nối lại?".
-- **Hạn chế lạm dụng 😤.** Emoji gắn với hình ảnh (👀, 🎒) cho kết quả tốt hơn.
-- **Cần gài thêm lời kêu gọi chia sẻ, vì Shares đang bằng 0 ở mọi video:** "Tag đứa bạn hay để laptop dầm mưa", "Gửi cho người hay ngồi xe buýt". Kèm câu hỏi chọn A/B để kéo bình luận.
-- **Lưu ý về độ tin cậy:** chênh lệch điểm còn rất nhỏ (3–6) nên các kết luận trên chỉ mang tính định hướng. Hãy A/B test lại các góc "laptop ướt" và "nhìn trộm màn hình" trước khi nhân rộng.
+- **Dữ liệu còn rất mỏng** (Score chỉ 3–6, Shares = 0, hầu hết chỉ 1 comment), nên các quy tắc dưới đây là giả thuyết để thử, chưa phải kết luận chắc chắn.
+- **Ưu tiên hook về nỗi sợ mất mát hoặc hư hại tài sản:** laptop ướt vì mưa (Score 6, cao nhất), bị đọc trộm tin nhắn (5), balo rẻ làm xước laptop (4). Hook cảnh báo rủi ro hiệu quả hơn hook kêu bất tiện.
+- **Chủ đề "gộp nhiều thành một" ổn định ở mức khá** (3 cục sạc thành 1, 2 túi thành 1 balo), đều đạt 4 điểm. Nên giữ, kèm con số cụ thể.
+- **Tránh các nỗi đau nhàm, ai cũng nói:** sạc chậm, dây rối, sạc dự phòng cồng kềnh, tụt pin. Nhóm này đều chỉ đạt 3 điểm.
+- **Hook phải là một câu ngắn, một tình huống cụ thể, dễ hình dung.** Không nhồi thông số, giá hay bảo hành vào hook (bài Anker dài chỉ được 3 điểm). Để chi tiết sản phẩm xuống phần thân.
+- **Tránh hook mơ hồ hoặc kén người xem:** "Ba thiết bị mà vẫn phải kết nối lại?" khó hiểu, còn "Balo 7 triệu" quá ngách. Nên chọn tình huống đại chúng như mưa, công tác, nơi công cộng.
+- **Chưa bài nào có share, nên cần thêm yếu tố khiến người xem muốn gửi cho người khác:** CTA kiểu "tag đứa bạn hay…", hoặc mẹo hữu ích đáng lưu. Thêm câu hỏi mở cuối bài để kéo comment.
+- **Giữ định dạng câu hỏi tu từ kèm 1 emoji cảm xúc.** Thử thêm các góc riêng tư/an ninh và thời tiết theo mùa, vì đây là hai hướng mạnh nhất hiện có.
