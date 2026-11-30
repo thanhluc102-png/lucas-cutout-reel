@@ -1,8 +1,8 @@
-- **Dữ liệu còn rất mỏng** (Score chỉ 3–6, Shares = 0, hầu hết chỉ 1 comment), nên các quy tắc dưới đây là giả thuyết để thử, chưa phải kết luận chắc chắn.
-- **Ưu tiên hook về nỗi sợ mất mát hoặc hư hại tài sản:** laptop ướt vì mưa (Score 6, cao nhất), bị đọc trộm tin nhắn (5), balo rẻ làm xước laptop (4). Hook cảnh báo rủi ro hiệu quả hơn hook kêu bất tiện.
-- **Chủ đề "gộp nhiều thành một" ổn định ở mức khá** (3 cục sạc thành 1, 2 túi thành 1 balo), đều đạt 4 điểm. Nên giữ, kèm con số cụ thể.
-- **Tránh các nỗi đau nhàm, ai cũng nói:** sạc chậm, dây rối, sạc dự phòng cồng kềnh, tụt pin. Nhóm này đều chỉ đạt 3 điểm.
-- **Hook phải là một câu ngắn, một tình huống cụ thể, dễ hình dung.** Không nhồi thông số, giá hay bảo hành vào hook (bài Anker dài chỉ được 3 điểm). Để chi tiết sản phẩm xuống phần thân.
-- **Tránh hook mơ hồ hoặc kén người xem:** "Ba thiết bị mà vẫn phải kết nối lại?" khó hiểu, còn "Balo 7 triệu" quá ngách. Nên chọn tình huống đại chúng như mưa, công tác, nơi công cộng.
-- **Chưa bài nào có share, nên cần thêm yếu tố khiến người xem muốn gửi cho người khác:** CTA kiểu "tag đứa bạn hay…", hoặc mẹo hữu ích đáng lưu. Thêm câu hỏi mở cuối bài để kéo comment.
-- **Giữ định dạng câu hỏi tu từ kèm 1 emoji cảm xúc.** Thử thêm các góc riêng tư/an ninh và thời tiết theo mùa, vì đây là hai hướng mạnh nhất hiện có.
+- Ưu tiên hook về **balo chống nước / bảo vệ laptop**. "Mưa tạt… laptop ướt nhẹp" đạt điểm cao nhất (6). Nên tả cảnh cụ thể, có hậu quả thấy được (ướt nhẹp, xước laptop).
+- Nhóm khá thứ hai (điểm 4): **gom gọn đồ** ("mang 3 cục sạc", "công tác 2–3 ngày phải xách hai túi / balo không vừa"). Nên nêu con số cụ thể (3 cục, 2 ngày, 16 inch) để người xem tự đối chiếu với mình.
+- Tránh hook than **sạc chậm / hết pin / dây rối / pin dự phòng tuột / ví thẻ**. Các hook này đều chỉ đạt điểm 3, quá chung chung và không tạo phản ứng.
+- Không nhồi thông số và giá vào hook. Bản Anker 45W dài, đủ spec và giá 800.000đ vẫn chỉ được 3 điểm. Hook giữ 1 câu ≤12 từ, còn spec và giá để sau.
+- Share đang bằng 0 ở mọi bài. Thêm yếu tố đáng chia sẻ như mẹo xếp đồ đi công tác, checklist, hoặc "tag đứa bạn hay…" để kéo share (trọng số ×5).
+- Mỗi bài chỉ có khoảng 1 comment. Nên kết bằng một câu hỏi lựa chọn dễ trả lời (VD: "Bạn đi công tác mang balo hay vali?") để tăng comment.
+- Đổi công thức "Câu hỏi than phiền? + 😤" vì đã lặp quá nhiều. Thử thêm dạng so sánh trước/sau, con số gây bất ngờ, hoặc lời khẳng định gây tranh luận.
+- Dữ liệu còn rất mỏng (điểm chỉ 3–6). Coi các hướng trên là giả thuyết, cần thử thêm nhiều biến thể cho nhóm balo/du lịch rồi đo lại.
