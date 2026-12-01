@@ -1,8 +1,8 @@
-- Ưu tiên hook về **balo chống nước / bảo vệ laptop**. "Mưa tạt… laptop ướt nhẹp" đạt điểm cao nhất (6). Nên tả cảnh cụ thể, có hậu quả thấy được (ướt nhẹp, xước laptop).
-- Nhóm khá thứ hai (điểm 4): **gom gọn đồ** ("mang 3 cục sạc", "công tác 2–3 ngày phải xách hai túi / balo không vừa"). Nên nêu con số cụ thể (3 cục, 2 ngày, 16 inch) để người xem tự đối chiếu với mình.
-- Tránh hook than **sạc chậm / hết pin / dây rối / pin dự phòng tuột / ví thẻ**. Các hook này đều chỉ đạt điểm 3, quá chung chung và không tạo phản ứng.
-- Không nhồi thông số và giá vào hook. Bản Anker 45W dài, đủ spec và giá 800.000đ vẫn chỉ được 3 điểm. Hook giữ 1 câu ≤12 từ, còn spec và giá để sau.
-- Share đang bằng 0 ở mọi bài. Thêm yếu tố đáng chia sẻ như mẹo xếp đồ đi công tác, checklist, hoặc "tag đứa bạn hay…" để kéo share (trọng số ×5).
-- Mỗi bài chỉ có khoảng 1 comment. Nên kết bằng một câu hỏi lựa chọn dễ trả lời (VD: "Bạn đi công tác mang balo hay vali?") để tăng comment.
-- Đổi công thức "Câu hỏi than phiền? + 😤" vì đã lặp quá nhiều. Thử thêm dạng so sánh trước/sau, con số gây bất ngờ, hoặc lời khẳng định gây tranh luận.
-- Dữ liệu còn rất mỏng (điểm chỉ 3–6). Coi các hướng trên là giả thuyết, cần thử thêm nhiều biến thể cho nhóm balo/du lịch rồi đo lại.
+- **Dữ liệu còn rất mỏng**: điểm chỉ 3–6, không reel nào có share, comment gần như luôn bằng 1. Chênh lệch có thể do ngẫu nhiên, nên coi các điểm dưới đây là giả thuyết cần test tiếp, chưa phải quy luật chắc chắn.
+- **Ưu tiên hook kịch bản đi lại hoặc thời tiết gắn với balo**: "mưa tạt ướt laptop trong balo" đạt cao nhất (6 điểm). Các hook về balo mưa, công tác 2–3 ngày hay "xách hai túi" thường đạt 4 điểm.
+- **Đưa con số cụ thể vào nỗi đau**: "3 cục sạc", "2 laptop", "công tác hai ngày", "xách hai túi" có xu hướng nhỉnh hơn câu chung chung.
+- **Tránh nỗi đau quá phổ thông, mơ hồ**: sạc chậm, dây rối, tụt pin hay "ba thiết bị phải kết nối lại" đều chỉ đạt 3 điểm. Nếu dùng, hãy ghép với một bối cảnh cụ thể như sân bay, họp, hay đi mưa.
+- **Hook chỉ nên 1 câu ngắn, dưới khoảng 12 từ**: nhồi thông số và giá vào hook (mẫu Anker 45W, 800.000đ) không tăng tương tác. Để thông số, bảo hành và giá xuống phần thân.
+- **Emoji nên khớp ngữ cảnh** (🎒 cho balo, 🔌 cho sạc) thay vì lạm dụng 😤. Mẫu dùng 😤 đều chỉ đạt 3 điểm, dù dữ liệu chưa đủ để kết luận emoji là nguyên nhân.
+- **Bắt buộc có lời kêu gọi chia sẻ hoặc tag**, ví dụ "Tag đứa bạn hay đi công tác mà balo lúc nào cũng nhồi không vừa". Share đang bằng 0 nên đây là đòn bẩy lớn nhất.
+- **Chốt bằng câu hỏi mở để kéo comment**, ví dụ "Bạn từng bị ướt đồ vì balo chưa?" hoặc "Bạn đang mang mấy cục sạc?".
