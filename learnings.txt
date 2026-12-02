@@ -1,8 +1,8 @@
-- **Dữ liệu còn rất mỏng**: điểm chỉ 3–6, không reel nào có share, comment gần như luôn bằng 1. Chênh lệch có thể do ngẫu nhiên, nên coi các điểm dưới đây là giả thuyết cần test tiếp, chưa phải quy luật chắc chắn.
-- **Ưu tiên hook kịch bản đi lại hoặc thời tiết gắn với balo**: "mưa tạt ướt laptop trong balo" đạt cao nhất (6 điểm). Các hook về balo mưa, công tác 2–3 ngày hay "xách hai túi" thường đạt 4 điểm.
-- **Đưa con số cụ thể vào nỗi đau**: "3 cục sạc", "2 laptop", "công tác hai ngày", "xách hai túi" có xu hướng nhỉnh hơn câu chung chung.
-- **Tránh nỗi đau quá phổ thông, mơ hồ**: sạc chậm, dây rối, tụt pin hay "ba thiết bị phải kết nối lại" đều chỉ đạt 3 điểm. Nếu dùng, hãy ghép với một bối cảnh cụ thể như sân bay, họp, hay đi mưa.
-- **Hook chỉ nên 1 câu ngắn, dưới khoảng 12 từ**: nhồi thông số và giá vào hook (mẫu Anker 45W, 800.000đ) không tăng tương tác. Để thông số, bảo hành và giá xuống phần thân.
-- **Emoji nên khớp ngữ cảnh** (🎒 cho balo, 🔌 cho sạc) thay vì lạm dụng 😤. Mẫu dùng 😤 đều chỉ đạt 3 điểm, dù dữ liệu chưa đủ để kết luận emoji là nguyên nhân.
-- **Bắt buộc có lời kêu gọi chia sẻ hoặc tag**, ví dụ "Tag đứa bạn hay đi công tác mà balo lúc nào cũng nhồi không vừa". Share đang bằng 0 nên đây là đòn bẩy lớn nhất.
-- **Chốt bằng câu hỏi mở để kéo comment**, ví dụ "Bạn từng bị ướt đồ vì balo chưa?" hoặc "Bạn đang mang mấy cục sạc?".
+- **Dữ liệu còn rất mỏng** (Score 3–6, chênh nhau chỉ 1–2 tương tác, Shares = 0 ở tất cả video). Coi các điểm dưới đây là giả thuyết để A/B test tiếp, không phải quy luật chắc chắn.
+- **Ưu tiên hook "balo gặp mưa, laptop/đồ bị ướt"**: đây là chủ đề duy nhất đạt Score 6. Nên tả cảnh cụ thể, dễ hình dung (mưa tạt, ướt nhẹp) và gắn với tài sản giá trị (laptop).
+- **Nhóm khá (Score 4) là "gom gọn đồ"**: mang 3 cục sạc, công tác phải xách 2 túi, balo nhồi không vừa, cắm màn hình phải thêm cáp. Nên khai thác nỗi đau "mang nhiều, cồng kềnh" kèm con số cụ thể (3 cục, 2 túi, 2 ngày).
+- **Tránh nhồi thông số và giá vào hook**: bản Anker dài, nhiều spec, có giá chỉ đạt Score 3, ngang bản ngắn. Hook nên dưới khoảng 12 chữ, chỉ nêu 1 nỗi đau; để spec và giá ở phần thân hoặc caption.
+- **Tránh hook mơ hồ, trừu tượng** như "Ba thiết bị mà vẫn phải kết nối lại?". Người xem không hình dung ra cảnh nên tương tác thấp.
+- **Hạn chế các chủ đề cho kết quả thấp nhất**: chống trộm, thẻ thang máy, cáp rối, pin dự phòng lỏng, sạc chậm chung chung (đều Score 3). Nếu muốn dùng lại, cần viết cụ thể và gần gũi hơn.
+- **Ưu tiên kéo Share** vì Share có trọng số cao nhất mà hiện đang bằng 0. Thêm CTA rủ rê như "Tag đứa bạn hay đi công tác", "Gửi cho người hay quên sạc", tình huống hài, hoặc mẹo đóng balo hữu ích đáng lưu và chia sẻ.
+- **Comment hiện gần như cố định ở mức 1** cho mọi video. Nên kết thúc bằng câu hỏi dễ trả lời để kích comment thật, ví dụ "Bạn mang mấy cục sạc khi đi công tác?".
