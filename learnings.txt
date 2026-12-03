@@ -1,8 +1,8 @@
-- **Dữ liệu còn rất mỏng** (Score 3–6, chênh nhau chỉ 1–2 tương tác, Shares = 0 ở tất cả video). Coi các điểm dưới đây là giả thuyết để A/B test tiếp, không phải quy luật chắc chắn.
-- **Ưu tiên hook "balo gặp mưa, laptop/đồ bị ướt"**: đây là chủ đề duy nhất đạt Score 6. Nên tả cảnh cụ thể, dễ hình dung (mưa tạt, ướt nhẹp) và gắn với tài sản giá trị (laptop).
-- **Nhóm khá (Score 4) là "gom gọn đồ"**: mang 3 cục sạc, công tác phải xách 2 túi, balo nhồi không vừa, cắm màn hình phải thêm cáp. Nên khai thác nỗi đau "mang nhiều, cồng kềnh" kèm con số cụ thể (3 cục, 2 túi, 2 ngày).
-- **Tránh nhồi thông số và giá vào hook**: bản Anker dài, nhiều spec, có giá chỉ đạt Score 3, ngang bản ngắn. Hook nên dưới khoảng 12 chữ, chỉ nêu 1 nỗi đau; để spec và giá ở phần thân hoặc caption.
-- **Tránh hook mơ hồ, trừu tượng** như "Ba thiết bị mà vẫn phải kết nối lại?". Người xem không hình dung ra cảnh nên tương tác thấp.
-- **Hạn chế các chủ đề cho kết quả thấp nhất**: chống trộm, thẻ thang máy, cáp rối, pin dự phòng lỏng, sạc chậm chung chung (đều Score 3). Nếu muốn dùng lại, cần viết cụ thể và gần gũi hơn.
-- **Ưu tiên kéo Share** vì Share có trọng số cao nhất mà hiện đang bằng 0. Thêm CTA rủ rê như "Tag đứa bạn hay đi công tác", "Gửi cho người hay quên sạc", tình huống hài, hoặc mẹo đóng balo hữu ích đáng lưu và chia sẻ.
-- **Comment hiện gần như cố định ở mức 1** cho mọi video. Nên kết thúc bằng câu hỏi dễ trả lời để kích comment thật, ví dụ "Bạn mang mấy cục sạc khi đi công tác?".
+- **Dữ liệu còn rất mỏng** (Score chỉ 3–6, Shares = 0 ở cả 20 reel), nên các kết luận dưới đây chỉ là xu hướng sơ bộ, cần test tiếp để xác nhận.
+- **Ưu tiên hook về balo và bảo vệ laptop**, nhất là kịch bản mưa ướt đồ ("Mưa tạt một trận là laptop trong balo ướt nhẹp?" đạt Score cao nhất là 6). Laptop bị trầy và balo nhồi không vừa cũng đạt 4.
+- **Hook gọn đồ, giảm số món mang theo đạt khá** ("3 cục sạc", "xách hai túi", "thêm sợi cáp khác" đều đạt 4). Nên nhấn vào ý "một món thay nhiều món".
+- **Hạn chế hook về pin dự phòng hoặc tốc độ sạc** (cồng kềnh, lỏng lẻo, sạc chậm, tụt pin giữa ngày). Tất cả chỉ đạt 3 điểm và nghe nhàm vì đã quá phổ biến.
+- **Tránh hook mơ hồ hoặc quá ngách** như "Ba thiết bị mà vẫn phải kết nối lại?", "thẻ thang máy" hay "trộm rạch túi sân bay". Người xem khó thấy mình trong tình huống đó nên tương tác thấp.
+- **Hook nên kể một cảnh cụ thể, có hậu quả thấy được** (mưa → laptop ướt). Câu hỏi than vãn chung chung như "Mệt.", "😩" thì tương tác kém.
+- **Cần thêm yếu tố kích thích share** vì Shares đang bằng 0 toàn bộ. Có thể dùng câu kêu gọi tag hoặc gửi cho người cụ thể, ví dụ "Tag đứa hay đi công tác…", "Gửi cho người hay quên sạc", hoặc mẹo hữu ích đáng lưu lại.
+- **Cuối reel nên đặt câu hỏi dễ trả lời** để tăng comment, ví dụ "Balo bạn chống nước chưa?" hoặc "Bạn đang mang mấy cục sạc?". Comment hiện chỉ khoảng 1 mỗi reel.
