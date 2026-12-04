@@ -1,8 +1,8 @@
-- **Dữ liệu còn rất mỏng** (Score chỉ 3–6, Shares = 0 ở cả 20 reel), nên các kết luận dưới đây chỉ là xu hướng sơ bộ, cần test tiếp để xác nhận.
-- **Ưu tiên hook về balo và bảo vệ laptop**, nhất là kịch bản mưa ướt đồ ("Mưa tạt một trận là laptop trong balo ướt nhẹp?" đạt Score cao nhất là 6). Laptop bị trầy và balo nhồi không vừa cũng đạt 4.
-- **Hook gọn đồ, giảm số món mang theo đạt khá** ("3 cục sạc", "xách hai túi", "thêm sợi cáp khác" đều đạt 4). Nên nhấn vào ý "một món thay nhiều món".
-- **Hạn chế hook về pin dự phòng hoặc tốc độ sạc** (cồng kềnh, lỏng lẻo, sạc chậm, tụt pin giữa ngày). Tất cả chỉ đạt 3 điểm và nghe nhàm vì đã quá phổ biến.
-- **Tránh hook mơ hồ hoặc quá ngách** như "Ba thiết bị mà vẫn phải kết nối lại?", "thẻ thang máy" hay "trộm rạch túi sân bay". Người xem khó thấy mình trong tình huống đó nên tương tác thấp.
-- **Hook nên kể một cảnh cụ thể, có hậu quả thấy được** (mưa → laptop ướt). Câu hỏi than vãn chung chung như "Mệt.", "😩" thì tương tác kém.
-- **Cần thêm yếu tố kích thích share** vì Shares đang bằng 0 toàn bộ. Có thể dùng câu kêu gọi tag hoặc gửi cho người cụ thể, ví dụ "Tag đứa hay đi công tác…", "Gửi cho người hay quên sạc", hoặc mẹo hữu ích đáng lưu lại.
-- **Cuối reel nên đặt câu hỏi dễ trả lời** để tăng comment, ví dụ "Balo bạn chống nước chưa?" hoặc "Bạn đang mang mấy cục sạc?". Comment hiện chỉ khoảng 1 mỗi reel.
+- **Lưu ý độ tin cậy:** Chênh lệch giữa bài tốt nhất và kém nhất chỉ là 1 reaction (4 so với 3), 0 share, mọi bài đúng 1 comment (có thể là comment của chính page). Các xu hướng dưới đây chỉ là giả thuyết để A/B test, không phải kết luận chắc chắn.
+- **Ưu tiên hook kiểu "gom gọn, bớt đồ":** nhiều thiết bị hoặc nhiều món gom về một, như "3 cục sạc", "2 laptop cùng lúc", "xách hai túi", "thêm sợi cáp khác". Nhóm này đạt 4 điểm nhiều nhất.
+- **Ưu tiên tệp dân văn phòng, công tác, laptop:** các bối cảnh "công tác 2–3 ngày", "laptop bị trầy", "cắm màn hình" cho kết quả nhỉnh hơn bối cảnh chung chung.
+- **Dùng con số và tình huống cụ thể trong hook** (3 cục, 2 laptop, 3 ngày), tránh than chung kiểu "tụt pin lúc cần nhất" hay "hết pin giữa ngày".
+- **Hạn chế hook về pin dự phòng** (cồng kềnh, lỏng, dày cộm): cả 3 bài đều chỉ đạt 3 điểm, nên đổi góc tiếp cận nếu tiếp tục làm sản phẩm này.
+- **Tránh emoji 😤 và giọng cáu gắt:** cả 3 bài dùng 😤 đều đạt 3 điểm. Nên dùng 😮‍💨 hoặc 🎒, kèm giọng than nhẹ, đồng cảm.
+- **Chưa có bài nào được share:** reel tiếp theo nên thêm lý do để chia sẻ, như mẹo xếp balo công tác, danh sách đồ "đi 3 ngày chỉ 1 balo", hoặc kêu gọi "tag đứa bạn hay mang 3 cục sạc".
+- **Luôn ghi rõ tên sản phẩm cho từng reel** (hiện tất cả đang là "?") và cài CTA hỏi đáp ở cuối video để kéo comment thật, giúp lần phân tích sau có dữ liệu đáng tin hơn.
