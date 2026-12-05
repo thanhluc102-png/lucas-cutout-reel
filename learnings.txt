@@ -1,8 +1,8 @@
-- **Lưu ý độ tin cậy:** Chênh lệch giữa bài tốt nhất và kém nhất chỉ là 1 reaction (4 so với 3), 0 share, mọi bài đúng 1 comment (có thể là comment của chính page). Các xu hướng dưới đây chỉ là giả thuyết để A/B test, không phải kết luận chắc chắn.
-- **Ưu tiên hook kiểu "gom gọn, bớt đồ":** nhiều thiết bị hoặc nhiều món gom về một, như "3 cục sạc", "2 laptop cùng lúc", "xách hai túi", "thêm sợi cáp khác". Nhóm này đạt 4 điểm nhiều nhất.
-- **Ưu tiên tệp dân văn phòng, công tác, laptop:** các bối cảnh "công tác 2–3 ngày", "laptop bị trầy", "cắm màn hình" cho kết quả nhỉnh hơn bối cảnh chung chung.
-- **Dùng con số và tình huống cụ thể trong hook** (3 cục, 2 laptop, 3 ngày), tránh than chung kiểu "tụt pin lúc cần nhất" hay "hết pin giữa ngày".
-- **Hạn chế hook về pin dự phòng** (cồng kềnh, lỏng, dày cộm): cả 3 bài đều chỉ đạt 3 điểm, nên đổi góc tiếp cận nếu tiếp tục làm sản phẩm này.
-- **Tránh emoji 😤 và giọng cáu gắt:** cả 3 bài dùng 😤 đều đạt 3 điểm. Nên dùng 😮‍💨 hoặc 🎒, kèm giọng than nhẹ, đồng cảm.
-- **Chưa có bài nào được share:** reel tiếp theo nên thêm lý do để chia sẻ, như mẹo xếp balo công tác, danh sách đồ "đi 3 ngày chỉ 1 balo", hoặc kêu gọi "tag đứa bạn hay mang 3 cục sạc".
-- **Luôn ghi rõ tên sản phẩm cho từng reel** (hiện tất cả đang là "?") và cài CTA hỏi đáp ở cuối video để kéo comment thật, giúp lần phân tích sau có dữ liệu đáng tin hơn.
+- **Dữ liệu chưa đủ để kết luận:** mọi bài chỉ chênh 3–4 điểm, đều 1 comment (có thể do chính page) và 0 share. Các xu hướng dưới đây rất yếu, chỉ nên coi là giả thuyết để thử tiếp, không phải quy luật.
+- **Ưu tiên thử hook "gom gọn nhiều thứ thành một":** cụ thể số lượng thiết bị/dây (vd: "Mang 3 cục chỉ để sạc điện thoại với laptop?", "sạc 2 laptop cùng lúc"). Nhóm này nhỉnh hơn hook than pin chung chung.
+- **Thử bối cảnh công tác ngắn ngày + đồ đạc không vừa:** gắn với người đi làm (vd: "Công tác ba ngày mà phải xách hai túi?").
+- **Hạn chế hook than pin/sạc chung chung:** "tụt pin", "hết pin giữa ngày", "sạc lề mề", "pin dày cộm" đều chỉ đạt điểm thấp nhất, có thể do quá quen thuộc.
+- **Tránh hook mơ hồ, không rõ sản phẩm:** vd "Ba thiết bị mà vẫn phải kết nối lại?". Người xem phải hiểu ngay đang nói về món gì.
+- **Chưa có hook nào tạo share, cần thử chủ động:** thêm lời kêu gọi kiểu "Tag đứa bạn hay quên sạc", mẹo xếp balo hữu ích, hoặc so sánh trước/sau đáng lưu lại.
+- **Thay đổi biến số rõ rệt hơn giữa các reel:** khác hẳn về định dạng (hỏi/khẳng định, có giá/không giá, hài hước/nghiêm túc), thay vì cùng một khuôn "Câu hỏi nỗi đau? + emoji". Như vậy lần đo sau mới thấy khác biệt thật.
+- **Nên tăng lượng tiếp cận trước khi tối ưu lời:** thêm boost nhẹ, đăng giờ cao điểm hoặc đăng thêm bài. Tương tác hiện quá thấp nên chưa thể đánh giá cách viết nào hiệu quả.
