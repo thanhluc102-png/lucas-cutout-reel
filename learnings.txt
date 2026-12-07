@@ -1,7 +1,8 @@
-- **Dữ liệu quá mỏng để kết luận chắc chắn:** 0 share, mỗi bài đúng 1 comment (có thể là comment của page), reactions chỉ 0–1. Chênh lệch điểm 3 và 4 có thể chỉ là ngẫu nhiên. Mọi gạch dưới đây chỉ là giả thuyết để thử nghiệm.
-- **Ưu tiên thử nhóm có điểm nhỉnh hơn:** công tác/du lịch ngắn ngày ("2–3 ngày mà phải xách 2 túi", "balo nhồi không vừa"), sạc nhiều thiết bị bằng 1 món ("3 cục sạc", "ổ cắm 2 laptop", "cắm màn hình thêm cáp") và bảo vệ laptop (trầy, ướt).
-- **Tạm giảm tần suất nhóm điểm thấp:** pin dự phòng "dày cui, cồng kềnh, cục gạch" (lặp 3 lần, đều điểm 3), dây cáp rối, thẻ thang máy, chống trộm. Không cần loại bỏ hẳn vì chưa đủ bằng chứng.
-- **Viết hook cụ thể, có con số và bối cảnh thật** ("3 ngày", "2 laptop", "3 cục sạc") thay vì than chung chung ("tụt pin lúc cần nhất").
-- **Không lặp lại cùng một nỗi đau với chữ na ná.** Mỗi reel nên là một góc mới để đo được khác biệt.
-- **Thêm lời kêu gọi tương tác rõ ràng** để kéo comment và share, vì hiện tất cả bài đều 0 share. Ví dụ: "Tag đứa hay xách 2 túi đi công tác", "Bạn mang mấy cục sạc? Comment số", "Lưu lại trước chuyến đi tới".
-- **Ghi rõ tên sản phẩm cho từng reel** (hiện toàn "(?)") và chạy đủ lượt hiển thị trước khi đánh giá. Chỉ coi một kiểu hook là "thắng" khi chênh rõ ở mức chục tương tác trở lên.
+- Dữ liệu gần như không phân hóa (mọi bài Score 3–4, 0 share, comment luôn = 1). Chênh lệch chỉ là 1 reaction, nên các quy tắc dưới đây là giả thuyết để A/B test, chưa phải kết luận.
+- Ưu tiên hook có con số cụ thể về số lượng hoặc thời gian, ví dụ "3 cục sạc", "2 laptop", "công tác 2–3 ngày", "hai túi". Nhóm này chiếm phần lớn các bài Score 4.
+- Ưu tiên bối cảnh dân văn phòng đi công tác và "gom gọn đồ nghề" (balo nhồi không vừa, nhiều sạc/cáp, cắm màn hình thêm cáp). Đây là chủ đề lặp lại nhiều nhất ở nhóm điểm cao.
+- Dùng hình ảnh so sánh đời thường, dễ hình dung, như "cầm như cục gạch" hay "laptop đang bị trầy". Tránh nỗi đau chung chung kiểu "tụt pin", "hết pin giữa ngày", "dây rối".
+- Hạn chế hook về nỗi lo xa, ít gặp (trộm rạch túi, mưa ướt laptop, chói màn hình) và các câu than ngắn kiểu "Mệt. 😤". Các hook này đều chỉ đạt Score 3.
+- Cả 20 bài đều 0 share, nên mỗi reel phải có lý do để chia sẻ: kèm CTA "tag/gửi cho đồng nghiệp hay đi công tác", hoặc nội dung mẹo xếp balo, checklist mang theo.
+- Thêm câu hỏi mở cuối bài để kéo comment thật, ví dụ "Balo bạn đang mang mấy cục sạc?". Hiện mỗi bài chỉ có 1 comment, khả năng là comment của chính page.
+- Ghi rõ tên sản phẩm cho từng reel để lần sau đo được hiệu quả theo sản phẩm. Dữ liệu hiện tại thiếu trường này nên chưa so sánh được.
