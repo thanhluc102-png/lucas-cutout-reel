@@ -1,8 +1,8 @@
-- Dữ liệu gần như không phân hóa (mọi bài Score 3–4, 0 share, comment luôn = 1). Chênh lệch chỉ là 1 reaction, nên các quy tắc dưới đây là giả thuyết để A/B test, chưa phải kết luận.
-- Ưu tiên hook có con số cụ thể về số lượng hoặc thời gian, ví dụ "3 cục sạc", "2 laptop", "công tác 2–3 ngày", "hai túi". Nhóm này chiếm phần lớn các bài Score 4.
-- Ưu tiên bối cảnh dân văn phòng đi công tác và "gom gọn đồ nghề" (balo nhồi không vừa, nhiều sạc/cáp, cắm màn hình thêm cáp). Đây là chủ đề lặp lại nhiều nhất ở nhóm điểm cao.
-- Dùng hình ảnh so sánh đời thường, dễ hình dung, như "cầm như cục gạch" hay "laptop đang bị trầy". Tránh nỗi đau chung chung kiểu "tụt pin", "hết pin giữa ngày", "dây rối".
-- Hạn chế hook về nỗi lo xa, ít gặp (trộm rạch túi, mưa ướt laptop, chói màn hình) và các câu than ngắn kiểu "Mệt. 😤". Các hook này đều chỉ đạt Score 3.
-- Cả 20 bài đều 0 share, nên mỗi reel phải có lý do để chia sẻ: kèm CTA "tag/gửi cho đồng nghiệp hay đi công tác", hoặc nội dung mẹo xếp balo, checklist mang theo.
-- Thêm câu hỏi mở cuối bài để kéo comment thật, ví dụ "Balo bạn đang mang mấy cục sạc?". Hiện mỗi bài chỉ có 1 comment, khả năng là comment của chính page.
-- Ghi rõ tên sản phẩm cho từng reel để lần sau đo được hiệu quả theo sản phẩm. Dữ liệu hiện tại thiếu trường này nên chưa so sánh được.
+- Dữ liệu rất mỏng: mọi video đều 1 comment, 0 share, chênh lệch chỉ 0–2 reaction, nên các kết luận dưới đây chỉ là xu hướng yếu cần tiếp tục kiểm chứng.
+- Ưu tiên hook tả một cảnh cụ thể, nhìn là hình dung ra ngay. Hook tốt nhất có thời điểm, vị trí và vấn đề rõ ràng: "Ngồi cạnh cửa sổ, màn MacBook chói lóa?" (Score 5).
+- Ưu tiên sản phẩm gắn với laptop/MacBook và bàn làm việc (chống chói, chống trầy, cáp màn hình, sạc chung laptop–điện thoại), vì nhóm này thường đạt 4–5 điểm.
+- Dùng phép so sánh đời thường, hài nhẹ và có con số cụ thể, ví dụ "cầm như cục gạch", "mang 3 cục sạc", "phải xách hai túi". Kiểu viết này nhỉnh hơn câu than phiền chung chung.
+- Tránh hook đánh vào nỗi sợ hoặc rủi ro (mất hộ chiếu, trộm rạch túi, mưa ướt laptop) vì đều chỉ đạt 3 điểm. Tránh cả hook mơ hồ, trừu tượng như "Ba thiết bị mà vẫn phải kết nối lại?".
+- Tránh lặp lại chủ đề "hết pin/tụt pin" chung chung. Đề tài này đã dùng nhiều lần và luôn ở mức 3 điểm.
+- Chưa video nào có share, nên cần thêm yếu tố khiến người xem muốn chia sẻ. Có thể gọi tên đối tượng cụ thể như "dân văn phòng", "người hay công tác", hoặc kết thúc bằng câu "Tag đứa bạn hay…".
+- Để kéo comment thật, kết reel bằng một câu hỏi lựa chọn dễ trả lời, ví dụ "Bạn thuộc team A hay B?", thay vì chỉ nêu vấn đề.
