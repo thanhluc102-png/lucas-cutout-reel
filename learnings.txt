@@ -1,8 +1,8 @@
-- **Dữ liệu chưa đủ tin cậy:** Score chỉ dao động 3–5, Comments luôn = 1 (có thể là comment ghim của page), Shares = 0 ở mọi bài. Các chênh lệch dưới đây chỉ là tín hiệu yếu, cần test thêm trước khi kết luận.
-- **Ưu tiên hook có cảnh cụ thể, nhìn thấy được:** bài cao nhất (5) là "Ngồi cạnh cửa sổ, màn MacBook chói lóa?". Nên vẽ một khoảnh khắc rõ ràng (nơi chốn + thiết bị + vấn đề) thay vì than phiền chung chung.
-- **Nghiêng về nhóm laptop / dân văn phòng / công tác:** các hook về MacBook, laptop trầy, cắm màn hình thêm cáp, công tác 2–3 ngày balo không vừa đều đạt 4–5.
-- **Dùng phép so sánh hình ảnh hoặc con số đời thường:** "cầm như cục gạch", "mang 3 cục sạc", "phải xách hai túi" nhỉnh hơn các câu trừu tượng như "phải kết nối lại" hay "hết pin giữa ngày".
-- **Tránh lặp chủ đề đã bão hòa:** dây rối, sạc dự phòng dày, hết pin chung chung đã xuất hiện nhiều lần và đều chỉ đạt 3. Nếu dùng lại thì phải có góc mới.
-- **Phá khuôn mẫu "câu hỏi + 😩/😮‍💨":** 100% hook đang cùng một công thức. Hãy thử câu khẳng định gây bất ngờ, con số, so sánh trước/sau hoặc mẹo "ít ai biết".
-- **Chủ động tạo lý do để share (đang = 0):** thêm CTA kiểu "tag đứa bạn hay quên sạc", "lưu lại trước chuyến công tác", hoặc đưa mẹo xếp đồ/checklist hữu ích để người xem muốn chia sẻ.
-- **Kích comment thật:** kết bằng câu hỏi lựa chọn dễ trả lời, ví dụ "Bạn mang mấy cục sạc khi đi công tác? 1 hay 3?", thay vì chỉ giới thiệu sản phẩm.
+- **Dữ liệu gần như phẳng (Score 3–5, chênh lệch chỉ 0–2 reaction), nên chỉ dùng làm định hướng sơ bộ.** Mọi bài đều có đúng 1 comment và 0 share, có thể comment đó là của page. Ưu tiên lớn nhất là tạo comment thật và share.
+- **Hook tốt nhất (5 điểm) là bối cảnh cụ thể, dễ hình dung:** "Ngồi cạnh cửa sổ, màn MacBook chói lóa?". Hãy viết hook kiểu "địa điểm + thiết bị cụ thể + khó chịu nhìn thấy được", nêu đích danh thiết bị như MacBook, laptop, màn hình.
+- **Nhóm khá (4 điểm):** sạc gộp nhiều thiết bị, balo đi công tác ngắn ngày, cáp màn hình, laptop bị trầy, sạc dự phòng "như cục gạch". Ví von hình ảnh và con số cụ thể ("3 cục", "2 ngày") giúp hook rõ hơn.
+- **Tránh hook chung chung, đã nhàm:** "tụt pin lúc cần nhất", "dây cáp rối nùi", "rối cả bàn", "sợ mất hộ chiếu", "mưa ướt laptop", "chơi game trễ nhịp". Các hook này đều chỉ đạt 3 điểm.
+- **Không lặp một nỗi đau với nhiều cách nói.** Pin dự phòng cồng kềnh và dây rối đã bị dùng 3–4 lần mà không cải thiện.
+- **Cuối caption bắt buộc có câu hỏi kéo comment thật,** ví dụ: "Bạn đang mang mấy cục sạc? Comment số", "Team balo hay vali?".
+- **Thêm lý do để share:** gợi ý tag người phù hợp ("Tag đứa bạn hay đi công tác mà xách 2 túi"), hoặc biến nội dung thành mẹo/checklist đáng lưu ("3 món gọn balo công tác 2 ngày").
+- **Cho đối tượng làm văn phòng/công tác dùng laptop tự nhận ra mình,** ví dụ "dân văn phòng", "người đi công tác". Cách này hiệu quả hơn nói chung chung với "bạn".
