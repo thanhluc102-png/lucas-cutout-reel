@@ -1,8 +1,7 @@
-- **Dữ liệu gần như phẳng (Score 3–5, chênh lệch chỉ 0–2 reaction), nên chỉ dùng làm định hướng sơ bộ.** Mọi bài đều có đúng 1 comment và 0 share, có thể comment đó là của page. Ưu tiên lớn nhất là tạo comment thật và share.
-- **Hook tốt nhất (5 điểm) là bối cảnh cụ thể, dễ hình dung:** "Ngồi cạnh cửa sổ, màn MacBook chói lóa?". Hãy viết hook kiểu "địa điểm + thiết bị cụ thể + khó chịu nhìn thấy được", nêu đích danh thiết bị như MacBook, laptop, màn hình.
-- **Nhóm khá (4 điểm):** sạc gộp nhiều thiết bị, balo đi công tác ngắn ngày, cáp màn hình, laptop bị trầy, sạc dự phòng "như cục gạch". Ví von hình ảnh và con số cụ thể ("3 cục", "2 ngày") giúp hook rõ hơn.
-- **Tránh hook chung chung, đã nhàm:** "tụt pin lúc cần nhất", "dây cáp rối nùi", "rối cả bàn", "sợ mất hộ chiếu", "mưa ướt laptop", "chơi game trễ nhịp". Các hook này đều chỉ đạt 3 điểm.
-- **Không lặp một nỗi đau với nhiều cách nói.** Pin dự phòng cồng kềnh và dây rối đã bị dùng 3–4 lần mà không cải thiện.
-- **Cuối caption bắt buộc có câu hỏi kéo comment thật,** ví dụ: "Bạn đang mang mấy cục sạc? Comment số", "Team balo hay vali?".
-- **Thêm lý do để share:** gợi ý tag người phù hợp ("Tag đứa bạn hay đi công tác mà xách 2 túi"), hoặc biến nội dung thành mẹo/checklist đáng lưu ("3 món gọn balo công tác 2 ngày").
-- **Cho đối tượng làm văn phòng/công tác dùng laptop tự nhận ra mình,** ví dụ "dân văn phòng", "người đi công tác". Cách này hiệu quả hơn nói chung chung với "bạn".
+- Dữ liệu quá mỏng (Score 3–5, chênh nhau chỉ 0–2 reaction, Shares = 0 toàn bộ, mỗi video đúng 1 comment, có thể là comment ghim của page) nên mọi kết luận chỉ là tín hiệu yếu. Cần A/B test thêm trước khi chốt.
+- Hook tốt nhất là cảnh cụ thể, nhìn thấy được, gắn tên thiết bị: "Ngồi cạnh cửa sổ, màn MacBook chói lóa?" (Score 5). Hãy ưu tiên bối cảnh thật + tên thiết bị cụ thể (MacBook, iPhone…) thay cho từ chung chung.
+- Nhóm khá (Score 4) gồm: sạc đa cổng thay 3 cục sạc, balo công tác 2–3 ngày, cáp màn hình, laptop bị trầy, pin dự phòng "như cục gạch". Đây là các nỗi đau hằng ngày của dân văn phòng, đi công tác, nên tiếp tục khai thác.
+- Nên tránh hoặc giảm các hook lặp lại "rối dây/rối nùi" và "pin dày cộm" vì viết nhiều lần mà phần lớn chỉ đạt Score 3. Các chủ đề lệch tệp như game, hộ chiếu, đồ bẩn, mưa ướt cũng chỉ đạt 3 điểm.
+- Không lạm dụng mô-típ "Câu hỏi + emoji 😩/😮‍💨" vì hook nào cũng dùng nên không tạo khác biệt. Hãy thử thêm hook khẳng định, con số gây sốc, hoặc so sánh trước/sau.
+- Shares đang bằng 0 nên mỗi reel cần có lý do để chia sẻ: mẹo hữu ích, checklist đồ công tác, hoặc câu tag kiểu "tag đứa bạn hay mang 3 cục sạc".
+- Kết reel bằng câu hỏi mở dễ trả lời (ví dụ: "Bạn đang mang mấy cục sạc?") để kéo comment thật từ khách, không chỉ dựa vào comment của page.
