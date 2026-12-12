@@ -1,7 +1,8 @@
-- Dữ liệu quá mỏng (Score 3–5, chênh nhau chỉ 0–2 reaction, Shares = 0 toàn bộ, mỗi video đúng 1 comment, có thể là comment ghim của page) nên mọi kết luận chỉ là tín hiệu yếu. Cần A/B test thêm trước khi chốt.
-- Hook tốt nhất là cảnh cụ thể, nhìn thấy được, gắn tên thiết bị: "Ngồi cạnh cửa sổ, màn MacBook chói lóa?" (Score 5). Hãy ưu tiên bối cảnh thật + tên thiết bị cụ thể (MacBook, iPhone…) thay cho từ chung chung.
-- Nhóm khá (Score 4) gồm: sạc đa cổng thay 3 cục sạc, balo công tác 2–3 ngày, cáp màn hình, laptop bị trầy, pin dự phòng "như cục gạch". Đây là các nỗi đau hằng ngày của dân văn phòng, đi công tác, nên tiếp tục khai thác.
-- Nên tránh hoặc giảm các hook lặp lại "rối dây/rối nùi" và "pin dày cộm" vì viết nhiều lần mà phần lớn chỉ đạt Score 3. Các chủ đề lệch tệp như game, hộ chiếu, đồ bẩn, mưa ướt cũng chỉ đạt 3 điểm.
-- Không lạm dụng mô-típ "Câu hỏi + emoji 😩/😮‍💨" vì hook nào cũng dùng nên không tạo khác biệt. Hãy thử thêm hook khẳng định, con số gây sốc, hoặc so sánh trước/sau.
-- Shares đang bằng 0 nên mỗi reel cần có lý do để chia sẻ: mẹo hữu ích, checklist đồ công tác, hoặc câu tag kiểu "tag đứa bạn hay mang 3 cục sạc".
-- Kết reel bằng câu hỏi mở dễ trả lời (ví dụ: "Bạn đang mang mấy cục sạc?") để kéo comment thật từ khách, không chỉ dựa vào comment của page.
+- Dữ liệu còn rất mỏng: mọi video đều đúng 1 comment, 0 share, chênh lệch chỉ 0-2 reaction. Coi các kết luận dưới đây là giả thuyết để test tiếp, chưa phải quy luật chắc chắn.
+- Hook tốt nhất là một khoảnh khắc cụ thể, dễ hình dung, gắn với dân văn phòng dùng laptop/MacBook (VD: "Ngồi cạnh cửa sổ, màn MacBook chói lóa?" đạt Score 5). Ưu tiên tả đúng bối cảnh, vị trí, thiết bị thay vì than phiền chung chung.
+- Nhóm khá (Score 4) gồm công tác ngắn ngày mà balo không đủ chỗ, laptop bị trầy trong balo cũ, cắm màn hình phải thêm cáp, sạc dự phòng "cầm như cục gạch". Nên khai thác tiếp các nỗi đau về không gian, bảo vệ máy và setup bàn làm việc.
+- Tránh lặp chủ đề "dây cáp/cục sạc rối đầu giường, rối bàn": đã dùng 4-5 lần, lần nào cũng chỉ được Score 3. Hạn chế các ngách lạc nhóm khách như gaming, hộ chiếu, đồ sạch/đồ bẩn, mưa ướt laptop (đều Score 3).
+- Dùng phép so sánh hình ảnh đời thường, hơi hài ("như cục gạch", "chói lóa") thay cho mô tả khô kiểu "cồng kềnh", "lỏng lẻo".
+- Đổi cấu trúc câu: không lạm dụng mẫu "X mà Y? 😩". Thử hook dạng khẳng định gây tò mò, con số cụ thể ("3 giây gọn cả bàn") hoặc câu hỏi chọn phe.
+- Chưa video nào có share, nên phần cuối caption bắt buộc kèm CTA kích tương tác: "Tag đứa bạn hay đi công tác", "Comment 'Muốn' để nhận giá", "Lưu lại trước chuyến đi tới".
+- Luôn ghi rõ tên sản phẩm trong lời reel và trong log để lần phân tích sau biết sản phẩm nào kéo tương tác.
