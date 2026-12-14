@@ -1,8 +1,8 @@
-- Dữ liệu còn rất mỏng: chênh lệch chỉ 3–5 điểm, 0 share ở mọi video, mỗi video đúng 1 comment (có thể là comment tự seed). Chỉ coi các xu hướng dưới đây là giả thuyết để A/B test tiếp, chưa phải kết luận chắc chắn.
-- Ưu tiên hook là một cảnh cụ thể, nhìn thấy được, gắn thiết bị đích danh, như "Ngồi cạnh cửa sổ, màn MacBook chói lóa?" (cao nhất, 5 điểm). Hãy nêu rõ bối cảnh, thời điểm và thiết bị thay vì than phiền chung chung.
-- Nhóm 4 điểm gồm công tác có số ngày cụ thể ("ba ngày", "hai ngày") và nỗi lo bảo vệ laptop (trầy). Nên dùng con số và tình huống đời thực, ví dụ "Công tác 3 ngày, chỉ một balo?".
-- So sánh hình ảnh hài hước giúp tăng reaction, như "cầm như cục gạch" (4) so với "dày cui, nhét túi quần cộm" (3). Mỗi hook nên có một phép so sánh đời thường dễ hình dung.
-- Hạn chế chủ đề "dây cáp rối": đã lặp 5–6 lần và phần lớn chỉ đạt 3 điểm, khán giả đã bão hòa. Nếu vẫn dùng thì phải đổi góc nhìn mới, như cắm màn hình hoặc setup bàn làm việc.
-- Tránh hook chung chung, thiếu cảnh: "Ba thiết bị mà vẫn phải kết nối lại?", "Pin dự phòng lỏng lẻo", "trễ nhịp chơi game", "sợ mất hộ chiếu", "mưa ướt laptop" đều chỉ đạt 3 điểm.
-- Share đang bằng 0 nên cần thêm yếu tố khiến người xem muốn gửi cho người khác. Kết reel bằng lời kêu gọi kiểu "Tag đứa bạn hay đi công tác mà xách 2 túi" hoặc "Gửi cho người ngồi cạnh cửa sổ ở văn phòng".
-- Để có comment thật, chốt bằng câu hỏi lựa chọn dễ trả lời, ví dụ "Bạn thuộc team 1 balo hay 2 túi?", "Bàn bạn đang có mấy cục sạc?". Đồng thời đổi đa dạng emoji, không lạm dụng 😩 và 😮‍💨.
+- **Dữ liệu còn rất mỏng**: điểm chỉ 3–5, Shares luôn bằng 0, Comments luôn bằng 1. Chênh lệch chủ yếu đến từ 1–2 reaction nên chỉ coi là xu hướng, cần tiếp tục A/B test.
+- **Ưu tiên hook là một cảnh cụ thể, gọi đúng tên thiết bị**. Hook điểm cao nhất (5): "Ngồi cạnh cửa sổ, màn MacBook chói lóa?". Nên viết theo công thức địa điểm hoặc tình huống + thiết bị + hậu quả.
+- **Hook về đi công tác/hành lý có số liệu** đạt 4 điểm ở cả 2 lần: "Công tác ba ngày mà phải xách hai túi?", "Công tác hai ngày mà balo nhồi không vừa?". Nên giữ dạng "X ngày mà…".
+- **Dùng so sánh hình ảnh đời thường** như "cầm như cục gạch" (4 điểm). Câu tả chung chung như "dày cui, cộm túi" chỉ được 3.
+- **Tránh lặp hook cũ**. Laptop ướt mưa (2 lần) và rối dây sạc (3 lần) đều chỉ 3–4 điểm. Hộ chiếu, đồ bẩn, game trễ nhịp, pin lỏng lẻo cũng chỉ đạt 3, nên tạm bỏ.
+- **Bổ sung kêu gọi chia sẻ** vì Shares đang bằng 0, ví dụ: "Tag đứa bạn hay đi công tác", "Share cho đứa bàn bừa nhất nhóm".
+- **Thêm câu hỏi mở cuối reel** để tăng comment thật, ví dụ: "Bạn đang mang mấy cục sạc?", "Balo bạn nặng mấy ký?".
+- **Giữ hook dưới 10 từ, dạng câu hỏi kèm 1 emoji**. Đa dạng emoji theo ngữ cảnh (🎒, 🌧️), đừng lặp mãi 😩 và 😮‍💨.
