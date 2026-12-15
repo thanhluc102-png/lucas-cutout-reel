@@ -1,8 +1,8 @@
-- **Dữ liệu còn rất mỏng**: điểm chỉ 3–5, Shares luôn bằng 0, Comments luôn bằng 1. Chênh lệch chủ yếu đến từ 1–2 reaction nên chỉ coi là xu hướng, cần tiếp tục A/B test.
-- **Ưu tiên hook là một cảnh cụ thể, gọi đúng tên thiết bị**. Hook điểm cao nhất (5): "Ngồi cạnh cửa sổ, màn MacBook chói lóa?". Nên viết theo công thức địa điểm hoặc tình huống + thiết bị + hậu quả.
-- **Hook về đi công tác/hành lý có số liệu** đạt 4 điểm ở cả 2 lần: "Công tác ba ngày mà phải xách hai túi?", "Công tác hai ngày mà balo nhồi không vừa?". Nên giữ dạng "X ngày mà…".
-- **Dùng so sánh hình ảnh đời thường** như "cầm như cục gạch" (4 điểm). Câu tả chung chung như "dày cui, cộm túi" chỉ được 3.
-- **Tránh lặp hook cũ**. Laptop ướt mưa (2 lần) và rối dây sạc (3 lần) đều chỉ 3–4 điểm. Hộ chiếu, đồ bẩn, game trễ nhịp, pin lỏng lẻo cũng chỉ đạt 3, nên tạm bỏ.
-- **Bổ sung kêu gọi chia sẻ** vì Shares đang bằng 0, ví dụ: "Tag đứa bạn hay đi công tác", "Share cho đứa bàn bừa nhất nhóm".
-- **Thêm câu hỏi mở cuối reel** để tăng comment thật, ví dụ: "Bạn đang mang mấy cục sạc?", "Balo bạn nặng mấy ký?".
-- **Giữ hook dưới 10 từ, dạng câu hỏi kèm 1 emoji**. Đa dạng emoji theo ngữ cảnh (🎒, 🌧️), đừng lặp mãi 😩 và 😮‍💨.
+- **Lưu ý dữ liệu:** Chênh lệch giữa các video chỉ 0–2 reaction, comment luôn = 1 (có thể là comment ghim/link), Shares đều = 0. Kết luận dưới đây chỉ là xu hướng yếu, cần test thêm.
+- **Hook tốt nhất: bối cảnh cụ thể, dễ hình dung.** Ví dụ "Ngồi cạnh cửa sổ, màn MacBook chói lóa?" (Score 5). Nên đặt người xem vào một khoảnh khắc thật (vị trí, thời điểm, thiết bị cụ thể) thay vì nêu vấn đề chung chung.
+- **Dùng con số và tình huống đi công tác.** "Công tác ba ngày mà phải xách hai túi?" và "Công tác hai ngày mà balo nhồi không vừa?" đều đạt 4. Nên giữ công thức "[thời lượng/số lượng] + mâu thuẫn".
+- **So sánh hình ảnh mạnh thắng mô tả khô.** "Cầm như cục gạch" (4) hơn "dày cui, nhét túi quần cộm" (3). Ưu tiên ẩn dụ đời thường, hơi hài.
+- **Sản phẩm đáng ưu tiên:** phụ kiện MacBook/màn hình (chống chói, hub/cáp màn hình), balo/túi du lịch gọn, sạc dự phòng mỏng. Tránh nói tràn lan về sạc dự phòng và cáp.
+- **Tránh lặp hook "rối dây sạc đầu giường/bàn".** Đã dùng ít nhất 5 biến thể và phần lớn chỉ đạt 3. Nếu bắt buộc dùng, đổi sang góc nhìn mới (ví dụ thẩm mỹ phòng, mất thời gian tìm dây).
+- **Tránh hook kiểu nỗi sợ chung chung hoặc ngách hẹp:** mưa ướt laptop (lặp 2 lần, đều 3), mất hộ chiếu, đồ sạch lẫn đồ bẩn, gaming trễ nhịp, ốp iPad nặng.
+- **Kéo Share và Comment thật:** thêm CTA cụ thể như "Tag đứa bạn hay đi công tác", "Bạn thuộc team mấy sợi dây?". Câu hỏi hook hiện tại chưa tạo được thảo luận. Emoji không tạo khác biệt, chỉ cần dùng 1 cái.
