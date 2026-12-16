@@ -1,8 +1,8 @@
-- **Dữ liệu còn rất mỏng.** Score chỉ dao động 3–5, chưa có share nào, và mọi video đều đúng 1 comment (có thể là comment tự động hoặc của page). Các quy tắc dưới đây chỉ là xu hướng tạm thời, cần A/B test thêm.
-- **Ưu tiên hook tả cảnh cụ thể, có hình ảnh ngay trước mắt.** Ví dụ: "Ngồi cạnh cửa sổ, màn MacBook chói lóa?" (cao nhất, 5) hoặc "cầm như cục gạch", "laptop đang bị trầy" (4). Nêu rõ bối cảnh + đồ vật + hậu quả nhìn thấy được.
-- **Nhóm sản phẩm đang nhỉnh hơn:** phụ kiện bảo vệ hoặc tối ưu laptop/MacBook (chống chói, chống trầy, hub cắm màn hình) và đồ gọn nhẹ cho công tác (balo nhồi không vừa).
-- **Dùng so sánh đời thường, hơi hài để tăng reaction.** Ví dụ: "như cục gạch", "rối tung". Tránh câu kể lể chung chung.
-- **Tránh lặp chủ đề đã khai thác nhiều.** "Đầu giường rối ba sợi dây sạc" và "mưa ướt laptop" đã dùng 3–5 lần, đa số chỉ được 3 điểm. Nếu dùng lại, phải đổi góc nhìn hoặc hình ảnh mới.
-- **Tránh hook mơ hồ, mang tính kỹ thuật, hoặc lệch tệp khách.** Ví dụ: "Ba thiết bị mà vẫn phải kết nối lại?", "chơi game trễ nhịp", hộ chiếu, đồ giặt. Các hook này đều ở mức 3.
-- **Thêm lời kêu gọi chia sẻ hoặc tag bạn bè ở cuối lời reel** (vd: "Tag ngay đứa bạn hay quên cáp"), vì hiện chưa có share nào. Đồng thời đặt câu hỏi mở để kéo comment thật.
-- **Giữ format hiện tại:** 1 câu hỏi ngắn dưới 10 từ, kèm 1 emoji. Nên thay bớt 😩/😮‍💨 (đang quá lặp) bằng emoji gắn với cảnh, như 🌞🎒💻.
+- Dữ liệu còn rất mỏng: mọi bài đều đúng 1 comment, 0 share, reactions chỉ 0–2. Chênh lệch chỉ 1–2 điểm nên mới là tín hiệu yếu, chưa phải quy luật chắc chắn.
+- Hook tốt nhất (5 điểm): bối cảnh cụ thể, nhìn thấy được, gắn tên thiết bị thật, ví dụ "Ngồi cạnh cửa sổ, màn MacBook chói lóa?". Nên ưu tiên kiểu "địa điểm/tình huống + thiết bị cụ thể + hậu quả trực quan".
+- Nhóm 4 điểm đều nêu một hậu quả hữu hình (trầy, cộm, cầm như cục gạch, nhồi không vừa, thêm cáp). Nên dùng so sánh hình ảnh đời thường và nỗi đau chạm được.
+- Tránh hook chung chung hoặc trừu tượng ("phải kết nối lại", "trễ nhịp", "sợ mất hộ chiếu", "đồ sạch lẫn đồ bẩn"). Nhóm này đều chỉ đạt 3 điểm.
+- Không lặp lại cùng một hook hay chủ đề. "Laptop ướt sũng" dùng 3 lần và "đầu giường rối dây sạc" dùng nhiều lần đều chỉ đạt 3 điểm. Mỗi reel cần một góc nỗi đau mới.
+- Share đang bằng 0 nên cần chủ động kéo tương tác: cuối lời reel gợi ý tag bạn bè ("Tag đứa hay đi công tác…") hoặc đặt câu hỏi lựa chọn A/B để khán giả bình luận.
+- Giữ format: một câu hỏi ngắn dưới 12 chữ kèm emoji cảm xúc. Thử thêm con số hoặc chi tiết gây tò mò, và thử thay emoji 😩/😮‍💨 (đang dùng quá nhiều) để kiểm tra lại.
+- Ưu tiên test tiếp các nhóm sản phẩm có tín hiệu: chống chói màn hình, balo hoặc túi chống sốc, sạc dự phòng mỏng, hub hoặc cáp màn hình. Mỗi nhóm nên test 2–3 biến thể hook để có dữ liệu đáng tin hơn.
