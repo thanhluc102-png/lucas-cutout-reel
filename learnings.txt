@@ -1,8 +1,8 @@
-- **Lưu ý dữ liệu:** Chênh lệch giữa các video chỉ 0–2 reaction, comment luôn = 1 (có thể là comment ghim/link), Shares đều = 0. Kết luận dưới đây chỉ là xu hướng yếu, cần test thêm.
-- **Hook tốt nhất: bối cảnh cụ thể, dễ hình dung.** Ví dụ "Ngồi cạnh cửa sổ, màn MacBook chói lóa?" (Score 5). Nên đặt người xem vào một khoảnh khắc thật (vị trí, thời điểm, thiết bị cụ thể) thay vì nêu vấn đề chung chung.
-- **Dùng con số và tình huống đi công tác.** "Công tác ba ngày mà phải xách hai túi?" và "Công tác hai ngày mà balo nhồi không vừa?" đều đạt 4. Nên giữ công thức "[thời lượng/số lượng] + mâu thuẫn".
-- **So sánh hình ảnh mạnh thắng mô tả khô.** "Cầm như cục gạch" (4) hơn "dày cui, nhét túi quần cộm" (3). Ưu tiên ẩn dụ đời thường, hơi hài.
-- **Sản phẩm đáng ưu tiên:** phụ kiện MacBook/màn hình (chống chói, hub/cáp màn hình), balo/túi du lịch gọn, sạc dự phòng mỏng. Tránh nói tràn lan về sạc dự phòng và cáp.
-- **Tránh lặp hook "rối dây sạc đầu giường/bàn".** Đã dùng ít nhất 5 biến thể và phần lớn chỉ đạt 3. Nếu bắt buộc dùng, đổi sang góc nhìn mới (ví dụ thẩm mỹ phòng, mất thời gian tìm dây).
-- **Tránh hook kiểu nỗi sợ chung chung hoặc ngách hẹp:** mưa ướt laptop (lặp 2 lần, đều 3), mất hộ chiếu, đồ sạch lẫn đồ bẩn, gaming trễ nhịp, ốp iPad nặng.
-- **Kéo Share và Comment thật:** thêm CTA cụ thể như "Tag đứa bạn hay đi công tác", "Bạn thuộc team mấy sợi dây?". Câu hỏi hook hiện tại chưa tạo được thảo luận. Emoji không tạo khác biệt, chỉ cần dùng 1 cái.
+- **Dữ liệu còn rất mỏng.** Score chỉ dao động 3–5, chưa có share nào, và mọi video đều đúng 1 comment (có thể là comment tự động hoặc của page). Các quy tắc dưới đây chỉ là xu hướng tạm thời, cần A/B test thêm.
+- **Ưu tiên hook tả cảnh cụ thể, có hình ảnh ngay trước mắt.** Ví dụ: "Ngồi cạnh cửa sổ, màn MacBook chói lóa?" (cao nhất, 5) hoặc "cầm như cục gạch", "laptop đang bị trầy" (4). Nêu rõ bối cảnh + đồ vật + hậu quả nhìn thấy được.
+- **Nhóm sản phẩm đang nhỉnh hơn:** phụ kiện bảo vệ hoặc tối ưu laptop/MacBook (chống chói, chống trầy, hub cắm màn hình) và đồ gọn nhẹ cho công tác (balo nhồi không vừa).
+- **Dùng so sánh đời thường, hơi hài để tăng reaction.** Ví dụ: "như cục gạch", "rối tung". Tránh câu kể lể chung chung.
+- **Tránh lặp chủ đề đã khai thác nhiều.** "Đầu giường rối ba sợi dây sạc" và "mưa ướt laptop" đã dùng 3–5 lần, đa số chỉ được 3 điểm. Nếu dùng lại, phải đổi góc nhìn hoặc hình ảnh mới.
+- **Tránh hook mơ hồ, mang tính kỹ thuật, hoặc lệch tệp khách.** Ví dụ: "Ba thiết bị mà vẫn phải kết nối lại?", "chơi game trễ nhịp", hộ chiếu, đồ giặt. Các hook này đều ở mức 3.
+- **Thêm lời kêu gọi chia sẻ hoặc tag bạn bè ở cuối lời reel** (vd: "Tag ngay đứa bạn hay quên cáp"), vì hiện chưa có share nào. Đồng thời đặt câu hỏi mở để kéo comment thật.
+- **Giữ format hiện tại:** 1 câu hỏi ngắn dưới 10 từ, kèm 1 emoji. Nên thay bớt 😩/😮‍💨 (đang quá lặp) bằng emoji gắn với cảnh, như 🌞🎒💻.
