@@ -1,8 +1,8 @@
-- Dữ liệu còn rất mỏng: mọi bài đều đúng 1 comment, 0 share, reactions chỉ 0–2. Chênh lệch chỉ 1–2 điểm nên mới là tín hiệu yếu, chưa phải quy luật chắc chắn.
-- Hook tốt nhất (5 điểm): bối cảnh cụ thể, nhìn thấy được, gắn tên thiết bị thật, ví dụ "Ngồi cạnh cửa sổ, màn MacBook chói lóa?". Nên ưu tiên kiểu "địa điểm/tình huống + thiết bị cụ thể + hậu quả trực quan".
-- Nhóm 4 điểm đều nêu một hậu quả hữu hình (trầy, cộm, cầm như cục gạch, nhồi không vừa, thêm cáp). Nên dùng so sánh hình ảnh đời thường và nỗi đau chạm được.
-- Tránh hook chung chung hoặc trừu tượng ("phải kết nối lại", "trễ nhịp", "sợ mất hộ chiếu", "đồ sạch lẫn đồ bẩn"). Nhóm này đều chỉ đạt 3 điểm.
-- Không lặp lại cùng một hook hay chủ đề. "Laptop ướt sũng" dùng 3 lần và "đầu giường rối dây sạc" dùng nhiều lần đều chỉ đạt 3 điểm. Mỗi reel cần một góc nỗi đau mới.
-- Share đang bằng 0 nên cần chủ động kéo tương tác: cuối lời reel gợi ý tag bạn bè ("Tag đứa hay đi công tác…") hoặc đặt câu hỏi lựa chọn A/B để khán giả bình luận.
-- Giữ format: một câu hỏi ngắn dưới 12 chữ kèm emoji cảm xúc. Thử thêm con số hoặc chi tiết gây tò mò, và thử thay emoji 😩/😮‍💨 (đang dùng quá nhiều) để kiểm tra lại.
-- Ưu tiên test tiếp các nhóm sản phẩm có tín hiệu: chống chói màn hình, balo hoặc túi chống sốc, sạc dự phòng mỏng, hub hoặc cáp màn hình. Mỗi nhóm nên test 2–3 biến thể hook để có dữ liệu đáng tin hơn.
+- **Dữ liệu còn quá mỏng** (chênh lệch chỉ 0–2 reaction, mọi bài đều đúng 1 comment, 0 share). Coi các điểm dưới là giả thuyết để thử, chưa phải quy luật chắc chắn.
+- **Ưu tiên hook tả cảnh cụ thể, nhìn thấy được, gắn thiết bị có tên.** Ví dụ: "Ngồi cạnh cửa sổ, màn MacBook chói lóa?" (điểm cao nhất), "Laptop trong balo cũ của bạn đang bị trầy?".
+- **Dùng so sánh hình ảnh đời thường và xưng "bạn"** để người xem thấy mình trong đó. Ví dụ: "cầm như cục gạch" đạt 4 điểm, còn "nhét túi quần cộm" chỉ 3.
+- **Nhóm sản phẩm nên đẩy:** chống chói/màn hình, hub/cáp màn hình, balo chống sốc, sạc dự phòng mỏng, balo công tác dung tích lớn.
+- **Tránh lặp lại hook cũ.** "Laptop trong balo ướt sũng" (3 lần) và "đầu giường rối ba sợi dây" (2 lần) đều chỉ 3 điểm. Mỗi reel cần một góc mới.
+- **Hạn chế hook gây lo sợ chung chung hoặc ngách hẹp**: mất hộ chiếu, đồ sạch lẫn đồ bẩn, gõ phím chơi game trễ nhịp, bàn phím to hết chỗ để chuột.
+- **Thêm lời kêu gọi chia sẻ ở cuối lời reel** vì share đang bằng 0. Ví dụ: "Tag ngay đứa bạn hay đi công tác", "Gửi cho người cần".
+- **Thêm câu hỏi mở để kéo comment thật** (hiện mỗi bài chỉ 1 comment). Ví dụ: "Bạn đang dùng mấy cục sạc? Comment số nhé".
