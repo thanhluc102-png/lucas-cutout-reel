@@ -1,8 +1,7 @@
-- **Dữ liệu còn quá mỏng** (chênh lệch chỉ 0–2 reaction, mọi bài đều đúng 1 comment, 0 share). Coi các điểm dưới là giả thuyết để thử, chưa phải quy luật chắc chắn.
-- **Ưu tiên hook tả cảnh cụ thể, nhìn thấy được, gắn thiết bị có tên.** Ví dụ: "Ngồi cạnh cửa sổ, màn MacBook chói lóa?" (điểm cao nhất), "Laptop trong balo cũ của bạn đang bị trầy?".
-- **Dùng so sánh hình ảnh đời thường và xưng "bạn"** để người xem thấy mình trong đó. Ví dụ: "cầm như cục gạch" đạt 4 điểm, còn "nhét túi quần cộm" chỉ 3.
-- **Nhóm sản phẩm nên đẩy:** chống chói/màn hình, hub/cáp màn hình, balo chống sốc, sạc dự phòng mỏng, balo công tác dung tích lớn.
-- **Tránh lặp lại hook cũ.** "Laptop trong balo ướt sũng" (3 lần) và "đầu giường rối ba sợi dây" (2 lần) đều chỉ 3 điểm. Mỗi reel cần một góc mới.
-- **Hạn chế hook gây lo sợ chung chung hoặc ngách hẹp**: mất hộ chiếu, đồ sạch lẫn đồ bẩn, gõ phím chơi game trễ nhịp, bàn phím to hết chỗ để chuột.
-- **Thêm lời kêu gọi chia sẻ ở cuối lời reel** vì share đang bằng 0. Ví dụ: "Tag ngay đứa bạn hay đi công tác", "Gửi cho người cần".
-- **Thêm câu hỏi mở để kéo comment thật** (hiện mỗi bài chỉ 1 comment). Ví dụ: "Bạn đang dùng mấy cục sạc? Comment số nhé".
+- Dữ liệu còn rất mỏng: Comments luôn = 1 (có thể là comment ghim/seeding), Shares = 0, Reactions chỉ 0–2. Chênh lệch giữa các hook gần như là nhiễu, nên coi các điểm dưới đây là giả thuyết cần test tiếp.
+- Hook nhỉnh nhất (Score 4–5) có cảnh cụ thể, nhìn là thấy ngay: "Ngồi cạnh cửa sổ, màn MacBook chói lóa?", "cầm như cục gạch", "laptop trong balo cũ đang bị trầy". Hãy ưu tiên bối cảnh đời thực, gọi tên thiết bị cụ thể (MacBook, iPhone) và dùng phép so sánh hình ảnh.
+- Nên nói thẳng với người xem về đồ của chính họ ("balo cũ của bạn") để gợi cảm giác "đúng mình rồi".
+- Tránh lặp hook đã dùng. "Rối dây sạc đầu giường" và "mưa ướt balo" xuất hiện 3–4 lần, đều chỉ được 3 điểm và đã bão hòa.
+- Tránh hook chung chung, thiếu hình ảnh như "trễ nhịp", "hết chỗ để", "sợ mất hộ chiếu", "đồ sạch lẫn đồ bẩn". Thay bằng một khoảnh khắc cụ thể, ví dụ "Tới quầy check-in mới lục tung balo tìm hộ chiếu?".
+- Phá khuôn "Câu hỏi + 😩". Thử thêm các dạng khác: khẳng định gây tò mò, so sánh trước/sau, con số ("Mỏng 1cm mà sạc 2 lần iPhone"), hoặc một câu hơi gây tranh cãi.
+- Lượt chia sẻ đang bằng 0. Cuối caption nên có lời kêu gọi chia sẻ cụ thể, như "Tag đứa bạn hay than hết pin" hoặc "Gửi cho người hay đi công tác", kèm câu hỏi mở để kích bình luận thật (ví dụ "Bạn đang dùng sạc mấy cổng?").
