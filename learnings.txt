@@ -1,7 +1,8 @@
-- Dữ liệu còn rất mỏng: Comments luôn = 1 (có thể là comment ghim/seeding), Shares = 0, Reactions chỉ 0–2. Chênh lệch giữa các hook gần như là nhiễu, nên coi các điểm dưới đây là giả thuyết cần test tiếp.
-- Hook nhỉnh nhất (Score 4–5) có cảnh cụ thể, nhìn là thấy ngay: "Ngồi cạnh cửa sổ, màn MacBook chói lóa?", "cầm như cục gạch", "laptop trong balo cũ đang bị trầy". Hãy ưu tiên bối cảnh đời thực, gọi tên thiết bị cụ thể (MacBook, iPhone) và dùng phép so sánh hình ảnh.
-- Nên nói thẳng với người xem về đồ của chính họ ("balo cũ của bạn") để gợi cảm giác "đúng mình rồi".
-- Tránh lặp hook đã dùng. "Rối dây sạc đầu giường" và "mưa ướt balo" xuất hiện 3–4 lần, đều chỉ được 3 điểm và đã bão hòa.
-- Tránh hook chung chung, thiếu hình ảnh như "trễ nhịp", "hết chỗ để", "sợ mất hộ chiếu", "đồ sạch lẫn đồ bẩn". Thay bằng một khoảnh khắc cụ thể, ví dụ "Tới quầy check-in mới lục tung balo tìm hộ chiếu?".
-- Phá khuôn "Câu hỏi + 😩". Thử thêm các dạng khác: khẳng định gây tò mò, so sánh trước/sau, con số ("Mỏng 1cm mà sạc 2 lần iPhone"), hoặc một câu hơi gây tranh cãi.
-- Lượt chia sẻ đang bằng 0. Cuối caption nên có lời kêu gọi chia sẻ cụ thể, như "Tag đứa bạn hay than hết pin" hoặc "Gửi cho người hay đi công tác", kèm câu hỏi mở để kích bình luận thật (ví dụ "Bạn đang dùng sạc mấy cổng?").
+- Dữ liệu còn quá mỏng: score chỉ 3–5, mọi bài đều đúng 1 comment (có thể là comment ghim link của page), chênh lệch chỉ 1–2 reaction. Coi các nhận định dưới đây là giả thuyết để test, chưa phải quy luật.
+- Ưu tiên hook gắn thiết bị cụ thể và bối cảnh cụ thể, ví dụ "Ngồi cạnh cửa sổ, màn MacBook chói lóa?" (score cao nhất, 5). Nêu tên máy và nơi chốn thay vì nói chung chung.
+- Dùng hình ảnh so sánh cảm giác trực quan: "cầm như cục gạch" (4) ăn hơn "nhét túi quần cộm" (3). Mỗi hook nên có một phép ví von dễ hình dung.
+- Nhóm nhỉnh hơn là đồ cho dân văn phòng dùng laptop: chống chói, cáp màn hình, balo chống trầy, gom cáp nhiều thiết bị. Các nhóm du lịch (hộ chiếu, túi đồ bẩn, vali), gaming và bàn phím hiện chỉ đạt mức sàn.
+- Không lặp lại chủ đề hoặc câu chữ. "Rối dây sạc đầu giường" đã dùng 5 lần, "mưa ướt laptop" 3 lần, đều chỉ đạt 3–4 điểm. Mỗi reel phải là một nỗi đau mới hoặc một góc nhìn mới.
+- Đừng chỉ dựa vào công thức "câu hỏi + emoji 😩": đang dùng gần như 100% bài và không tạo khác biệt. Thử thêm các dạng khác như số liệu ("3 giây gom gọn 3 sợi cáp"), so sánh trước/sau, hoặc câu khẳng định gây tò mò.
+- Chưa bài nào có share, mà share nặng điểm nhất. Hãy thêm lời kêu gọi chia sẻ có lý do, ví dụ "Tag đứa bạn bàn lúc nào cũng rối dây" hoặc "Gửi cho người hay đi công tác". Ưu tiên nội dung kiểu mẹo hữu ích để người xem muốn lưu và chia sẻ.
+- Đặt câu hỏi mở cuối caption để kéo comment thật, ví dụ "Bàn bạn đang có mấy sợi cáp?". Hiện tại chưa có comment tự nhiên từ người xem.
