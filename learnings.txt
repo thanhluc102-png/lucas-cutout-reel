@@ -1,7 +1,8 @@
-- Dữ liệu gần như đồng đều (Score 3–5, mỗi bài đúng 1 comment, 0 share), nên chênh lệch chỉ mang tính tham khảo, chưa đủ để kết luận chắc chắn. Ưu tiên thử nghiệm A/B thay vì lặp công thức cũ.
-- Nhóm hook nhỉnh nhất có hình ảnh cụ thể, nhìn thấy được và gắn với thiết bị đích danh: "màn MacBook chói lóa cạnh cửa sổ" (5), "laptop trong balo cũ bị trầy" (4), "sạc dự phòng cầm như cục gạch" (4). Nên viết theo kiểu này: thiết bị cụ thể, bối cảnh cụ thể, so sánh trực quan.
-- Tránh hook chung chung theo mô-típ "Đi công tác mà…?" (luôn chỉ đạt 3). Đổi sang một khoảnh khắc đau rõ ràng, có chi tiết đời thường.
-- Không tái chế hook cũ. "Laptop ướt sũng vì mưa" (3 lần) và "đầu giường rối dây sạc" (4 lần) đều chỉ đạt 3, vì khán giả đã bão hòa. Mỗi reel cần một góc nhìn mới.
-- Share đang bằng 0 ở mọi bài. Cần thêm yếu tố kích hoạt chia sẻ như "Tag đứa bạn hay…", mẹo hữu ích đáng lưu, hoặc tình huống hài dễ đồng cảm.
-- Comment chỉ dừng ở mức 1. Kết reel bằng câu hỏi dễ trả lời (chọn A/B, "bạn đang dùng loại nào?") hoặc ưu đãi kiểu "comment 'GIÁ' để nhận báo giá".
-- Đa dạng hóa định dạng hook: con số hoặc kết quả ("Mỏng bằng 1 chiếc iPhone"), so sánh trước/sau, câu phủ định gây tò mò, thay vì chỉ dùng câu hỏi nỗi đau kèm emoji 😩/😮‍💨 lặp lại.
+- Dữ liệu còn rất mỏng: Score chỉ 3–5, mọi video đều đúng 1 comment (có thể là comment của page) và 0 share, nên coi các kết luận dưới đây là giả thuyết cần thử tiếp, chưa phải quy luật chắc chắn.
+- Ưu tiên hook gắn với một cảnh cụ thể, dễ hình dung, như "Ngồi cạnh cửa sổ, màn MacBook chói lóa?" (Score cao nhất là 5). Tránh nỗi đau chung chung.
+- Dùng so sánh vật lý gây cảm giác khó chịu, ví dụ "cầm như cục gạch" (Score 4) thay vì chỉ nói "dày cui" (Score 3).
+- Nhóm đáng thử tiếp: chống chói MacBook, sạc dự phòng mỏng nhẹ, sạc/cáp đa năng gom dây, balo nhẹ khi đi công tác. Gói hộ chiếu, túi đồ bẩn, bàn phím gaming và bút iPad đều chỉ đạt mức sàn.
+- Không lặp lại hook cũ. "Laptop ướt mưa" và "đầu giường rối dây sạc" đã chạy 3–4 lần, gần như lần nào cũng chỉ ở mức sàn.
+- Emoji 😩 có mặt ở 2/4 hook điểm cao nhất, có thể ưu tiên thử. Nên dùng 1 emoji cảm xúc cuối hook, tránh emoji minh họa (🎯 ⌨️ ✍️) vì các hook dùng chúng đều chỉ đạt mức sàn.
+- Cuối caption luôn có câu hỏi kích comment thật để kiểm chứng tương tác, ví dụ "Bạn đang mang mấy cục sạc? Comment số nhé".
+- Cài yếu tố kích share vì share đang bằng 0: lời kêu gọi "Tag đứa bạn hay đi công tác", mẹo dùng hữu ích để lưu/chia sẻ, hoặc minigame "share nhận voucher".
