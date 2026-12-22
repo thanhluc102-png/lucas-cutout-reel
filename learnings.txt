@@ -1,8 +1,8 @@
-- Dữ liệu còn rất mỏng: Score chỉ 3–5, mọi video đều đúng 1 comment (có thể là comment của page) và 0 share, nên coi các kết luận dưới đây là giả thuyết cần thử tiếp, chưa phải quy luật chắc chắn.
-- Ưu tiên hook gắn với một cảnh cụ thể, dễ hình dung, như "Ngồi cạnh cửa sổ, màn MacBook chói lóa?" (Score cao nhất là 5). Tránh nỗi đau chung chung.
-- Dùng so sánh vật lý gây cảm giác khó chịu, ví dụ "cầm như cục gạch" (Score 4) thay vì chỉ nói "dày cui" (Score 3).
-- Nhóm đáng thử tiếp: chống chói MacBook, sạc dự phòng mỏng nhẹ, sạc/cáp đa năng gom dây, balo nhẹ khi đi công tác. Gói hộ chiếu, túi đồ bẩn, bàn phím gaming và bút iPad đều chỉ đạt mức sàn.
-- Không lặp lại hook cũ. "Laptop ướt mưa" và "đầu giường rối dây sạc" đã chạy 3–4 lần, gần như lần nào cũng chỉ ở mức sàn.
-- Emoji 😩 có mặt ở 2/4 hook điểm cao nhất, có thể ưu tiên thử. Nên dùng 1 emoji cảm xúc cuối hook, tránh emoji minh họa (🎯 ⌨️ ✍️) vì các hook dùng chúng đều chỉ đạt mức sàn.
-- Cuối caption luôn có câu hỏi kích comment thật để kiểm chứng tương tác, ví dụ "Bạn đang mang mấy cục sạc? Comment số nhé".
-- Cài yếu tố kích share vì share đang bằng 0: lời kêu gọi "Tag đứa bạn hay đi công tác", mẹo dùng hữu ích để lưu/chia sẻ, hoặc minigame "share nhận voucher".
+- Dữ liệu còn quá mỏng (score 3–5, 0 share, comment luôn = 1), nên coi các kết luận dưới đây là xu hướng tạm thời. Ưu tiên test thêm, đừng xem là quy luật.
+- Hook tốt nhất (score 5) nêu tên thiết bị cụ thể kèm một tình huống đời thực dễ hình dung, ví dụ "Ngồi cạnh cửa sổ, màn MacBook chói lóa?" hay "Hai MacBook hết pin, chỉ mang một cục sạc?". Hãy ưu tiên công thức [thiết bị Apple cụ thể] + [khoảnh khắc khó chịu rõ bối cảnh].
+- Nhóm sạc/pin (sạc dự phòng gọn, sạc nhiều máy, giảm cục sạc trong balo) nhỉnh hơn mặt bằng chung. Nên đẩy sản phẩm sạc đa cổng, GaN và pin mỏng, nhấn vào lợi ích "một cục cho tất cả" và "nhẹ balo".
+- Dùng so sánh hình ảnh đời thường như "cầm như cục gạch" hay "chỉ mang một cục". Kiểu này hiệu quả hơn than phiền chung chung như "rối", "lộn xộn".
+- Tránh lặp lại hook cũ hoặc gần giống (dây sạc rối đầu giường đã chạy 4 lần, laptop ướt mưa 3 lần, đều chỉ đạt 3 điểm). Mỗi reel cần một góc nhìn mới.
+- Hạn chế các hook "Đi công tác mà…" chung chung (đồ lộn xộn, hộ chiếu, vali) và các chủ đề ngách như bàn phím gaming, bút iPad. Nhóm này đều chỉ đạt 3 điểm.
+- Hiện chưa có share nào. Hãy thêm yếu tố đáng chia sẻ như mẹo hữu ích, "tag đứa bạn hay…", hoặc so sánh trước/sau. Kết thúc bằng câu hỏi để kéo comment thật.
+- Emoji không tạo khác biệt rõ rệt. Tập trung vào nội dung hook, không cần đổi emoji để test.
