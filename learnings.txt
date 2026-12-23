@@ -1,8 +1,8 @@
-- Dữ liệu còn quá mỏng (score 3–5, 0 share, comment luôn = 1), nên coi các kết luận dưới đây là xu hướng tạm thời. Ưu tiên test thêm, đừng xem là quy luật.
-- Hook tốt nhất (score 5) nêu tên thiết bị cụ thể kèm một tình huống đời thực dễ hình dung, ví dụ "Ngồi cạnh cửa sổ, màn MacBook chói lóa?" hay "Hai MacBook hết pin, chỉ mang một cục sạc?". Hãy ưu tiên công thức [thiết bị Apple cụ thể] + [khoảnh khắc khó chịu rõ bối cảnh].
-- Nhóm sạc/pin (sạc dự phòng gọn, sạc nhiều máy, giảm cục sạc trong balo) nhỉnh hơn mặt bằng chung. Nên đẩy sản phẩm sạc đa cổng, GaN và pin mỏng, nhấn vào lợi ích "một cục cho tất cả" và "nhẹ balo".
-- Dùng so sánh hình ảnh đời thường như "cầm như cục gạch" hay "chỉ mang một cục". Kiểu này hiệu quả hơn than phiền chung chung như "rối", "lộn xộn".
-- Tránh lặp lại hook cũ hoặc gần giống (dây sạc rối đầu giường đã chạy 4 lần, laptop ướt mưa 3 lần, đều chỉ đạt 3 điểm). Mỗi reel cần một góc nhìn mới.
-- Hạn chế các hook "Đi công tác mà…" chung chung (đồ lộn xộn, hộ chiếu, vali) và các chủ đề ngách như bàn phím gaming, bút iPad. Nhóm này đều chỉ đạt 3 điểm.
-- Hiện chưa có share nào. Hãy thêm yếu tố đáng chia sẻ như mẹo hữu ích, "tag đứa bạn hay…", hoặc so sánh trước/sau. Kết thúc bằng câu hỏi để kéo comment thật.
-- Emoji không tạo khác biệt rõ rệt. Tập trung vào nội dung hook, không cần đổi emoji để test.
+- **Dữ liệu còn rất mỏng.** Chênh lệch chỉ 3–5 điểm, chưa có share nào, và comment luôn bằng 1 (có thể là comment ghim của page). Chỉ nên coi các kết luận dưới đây là xu hướng tạm thời và cần tiếp tục A/B test.
+- **Ưu tiên hook gắn với thiết bị cụ thể, nhất là MacBook.** Hai hook điểm cao nhất (5) đều nhắc MacBook: "màn MacBook chói lóa" và "Hai MacBook hết pin". Nên gọi đúng tên máy thay vì nói chung chung "laptop".
+- **Đặt người xem vào một tình huống cụ thể, có hình ảnh.** Ví dụ: "ngồi cạnh cửa sổ", "hai máy, một cục sạc", "cầm như cục gạch". Bối cảnh rõ ràng kéo được reaction tốt hơn nỗi đau chung chung.
+- **Nhóm sản phẩm triển vọng:** sạc đa cổng, sạc nhanh, sạc dự phòng mỏng nhẹ và miếng chống chói màn hình. Hook về "gọn nhẹ, bớt nặng balo" cũng đạt điểm khá (4).
+- **Tránh hook chung chung, lặp lại.** Các hook như "mưa ướt laptop" (dùng 3 lần), "đi công tác lộn xộn/sợ mất đồ", "cáp rối" hay "bàn phím/gaming" đều chỉ đạt 0 reaction. Không lặp lại cùng một nỗi đau với câu chữ gần giống nhau.
+- **Viết hook ngắn, dạng câu hỏi dưới 10 chữ.** Nên có con số hoặc phép so sánh gây bất ngờ ("2 máy – 1 sạc", "mỏng bằng thẻ") thay vì kiểu "Đi công tác mà… 😩". Đổi emoji đa dạng, đừng lạm dụng 😩.
+- **Tạo lý do để share.** Hiện chưa có share nào, nên kết reel bằng lời kêu gọi gắn với người cụ thể, ví dụ: "Tag đứa bạn hay mượn sạc", "Gửi người đồng nghiệp dùng MacBook".
+- **Kích thích comment thật thay vì chỉ dựa vào comment của page.** Có thể đặt câu hỏi chọn A/B ("Bạn dùng mấy thiết bị? Comment số") hoặc mời comment "giá" để nhận báo giá.
