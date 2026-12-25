@@ -1,8 +1,7 @@
-- Dữ liệu còn rất mỏng: điểm chỉ dao động 3–5, Shares đều bằng 0, Comments luôn bằng 1 (có thể là comment ghim link của page). Mọi kết luận dưới đây chỉ là xu hướng sơ bộ, cần test thêm.
-- Ưu tiên hook gọi đích danh thiết bị và nỗi đau cụ thể. Hai hook điểm cao nhất (5) đều nhắc MacBook kèm một tình huống rõ ràng: "màn chói cạnh cửa sổ", "hai máy hết pin, một cục sạc".
-- Ưu tiên tình huống "một món giải quyết nhiều thứ", như một sạc cho nhiều máy, gọn balo hay thay cục gạch sạc dự phòng. Nhóm này đạt 4–5 điểm.
-- Hạn chế hook chung chung về du lịch hay công tác như hộ chiếu, đồ bẩn, balo lộn xộn hay vali lỉnh kỉnh. Nhóm này đều chỉ đạt điểm sàn (3).
-- Không lặp lại chủ đề đã chạy nhiều lần mà không ăn, như dây sạc rối (4 lần) hay laptop ướt mưa (2 lần). Nếu dùng lại thì phải đổi góc nhìn mới.
-- Hook là câu hỏi nỗi đau kèm emoji chưa tạo khác biệt vì 100% bài đều dùng công thức này. Nên thử format khác như con số gây sốc, so sánh trước/sau, câu khẳng định gây tranh luận, hoặc CTA kêu gọi tag bạn bè để kéo share.
-- Mỗi reel nên có một lý do để chia sẻ, chẳng hạn mẹo hữu ích, "tag đứa hay quên cáp" hoặc deal giới hạn, vì share đang bằng 0 và là chỉ số có trọng số cao nhất.
-- Ghi rõ tên sản phẩm cho từng reel để lần phân tích sau đánh giá được theo nhóm sản phẩm.
+- Dữ liệu còn rất mỏng (chênh lệch chỉ 1–2 reaction, 0 share), nên coi đây là xu hướng tạm thời cần tiếp tục kiểm chứng, chưa phải quy luật chắc chắn.
+- Ưu tiên hook nêu đích danh thiết bị Apple (MacBook, iPad) gắn với một tình huống cụ thể, thấy ngay được, ví dụ: "Ngồi cạnh cửa sổ, màn MacBook chói lóa?" và "Hai MacBook hết pin, chỉ mang một cục sạc?". Nhóm này đang dẫn đầu (Score 5).
+- Nhóm sạc/cáp/bàn làm việc nhỉnh hơn mặt bằng chung, nhất là khi có con số hoặc chi tiết đời thường như "hai máy một cục sạc", "cáp ngắn cũn phải kê sát ổ điện", "đầu giường rối dây".
+- Tránh lặp lại góc "mưa ướt laptop" và "đi công tác lộn xộn/vali lỉnh kỉnh". Đã thử nhiều biến thể nhưng đều chỉ đạt điểm sàn, nên đổi hẳn góc tiếp cận thay vì chỉ thay chữ.
+- Tránh hook chung chung chỉ nói nỗi sợ mà thiếu cảnh cụ thể ("sợ mất hộ chiếu", "balo nhét đồ lộn xộn"). Nên viết khung cảnh chính xác: ở đâu, thiết bị gì, khó chịu ra sao.
+- Chưa reel nào có share, vì vậy cần thêm lý do để chia sẻ: lời khuyên mẹo nhanh, so sánh trước/sau, hoặc câu kêu gọi "tag đứa bạn hay quên cáp". Comment cũng nên được kích thích bằng câu hỏi chọn A/B ở cuối reel.
+- Đa dạng emoji và giọng điệu, đừng mặc định 😩 cho mọi hook. Hãy thử mở bằng con số hoặc câu khẳng định gây tò mò thay vì luôn dùng câu hỏi than phiền.
