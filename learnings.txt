@@ -1,7 +1,8 @@
-- Dữ liệu còn rất mỏng (chênh lệch chỉ 1–2 reaction, 0 share), nên coi đây là xu hướng tạm thời cần tiếp tục kiểm chứng, chưa phải quy luật chắc chắn.
-- Ưu tiên hook nêu đích danh thiết bị Apple (MacBook, iPad) gắn với một tình huống cụ thể, thấy ngay được, ví dụ: "Ngồi cạnh cửa sổ, màn MacBook chói lóa?" và "Hai MacBook hết pin, chỉ mang một cục sạc?". Nhóm này đang dẫn đầu (Score 5).
-- Nhóm sạc/cáp/bàn làm việc nhỉnh hơn mặt bằng chung, nhất là khi có con số hoặc chi tiết đời thường như "hai máy một cục sạc", "cáp ngắn cũn phải kê sát ổ điện", "đầu giường rối dây".
-- Tránh lặp lại góc "mưa ướt laptop" và "đi công tác lộn xộn/vali lỉnh kỉnh". Đã thử nhiều biến thể nhưng đều chỉ đạt điểm sàn, nên đổi hẳn góc tiếp cận thay vì chỉ thay chữ.
-- Tránh hook chung chung chỉ nói nỗi sợ mà thiếu cảnh cụ thể ("sợ mất hộ chiếu", "balo nhét đồ lộn xộn"). Nên viết khung cảnh chính xác: ở đâu, thiết bị gì, khó chịu ra sao.
-- Chưa reel nào có share, vì vậy cần thêm lý do để chia sẻ: lời khuyên mẹo nhanh, so sánh trước/sau, hoặc câu kêu gọi "tag đứa bạn hay quên cáp". Comment cũng nên được kích thích bằng câu hỏi chọn A/B ở cuối reel.
-- Đa dạng emoji và giọng điệu, đừng mặc định 😩 cho mọi hook. Hãy thử mở bằng con số hoặc câu khẳng định gây tò mò thay vì luôn dùng câu hỏi than phiền.
+- **Dữ liệu còn rất mỏng:** mọi bài đều có đúng 1 comment (có thể là comment tự động), reaction chỉ 0–2, share bằng 0. Các quy tắc dưới đây chỉ là xu hướng sơ bộ, cần A/B test thêm.
+- **Ưu tiên nhóm sạc/cáp cho laptop và đa thiết bị.** Mọi bài đạt điểm 4–5 đều thuộc nhóm này: sạc nhiều MacBook, cáp dài, gom sạc giảm nặng balo, gọn dây đầu giường. Túi chống nước cũng có tín hiệu nhẹ.
+- **Hook phải có chi tiết cụ thể, đo được:** nêu thiết bị thật (MacBook, laptop), con số ("hai máy – một cục sạc") hoặc hệ quả rõ ràng ("phải kê sát ổ điện"). Tránh than chung chung kiểu "rối cả bàn", "lộn xộn".
+- **Dùng cấu trúc nghịch lý "X mà vẫn Y":** "Cáp xịn mà ngắn cũn", "Mưa nhẹ thôi mà laptop ướt". Sự trái ngược tạo tò mò tốt hơn câu hỏi nỗi đau đơn thuần.
+- **Tránh mở đầu "Đi công tác mà…" lặp lại.** Mẫu này đã dùng 5 lần và hầu hết chỉ đạt điểm 3. Nhóm bàn phím, iPad, túi du lịch cũng chưa có tương tác, nên giảm tần suất hoặc đổi góc tiếp cận.
+- **Đổi emoji, bỏ lạm dụng 😩.** Emoji này xuất hiện ở gần một nửa số hook mà không giúp tăng điểm. Nên chọn emoji gắn với vật thể (🔋 🌧️ 💻) hoặc bỏ hẳn.
+- **Chủ động kích thích share (hiện đang bằng 0):** thêm CTA như "Tag đứa bạn hay mượn sạc của bạn", hoặc kịch bản tình huống cặp đôi/đồng nghiệp dùng chung sạc để người xem gửi cho nhau.
+- **Kích thích comment thật bằng câu hỏi lựa chọn ở cuối:** ví dụ "Bạn đang mang mấy cục sạc? Comment số!" thay vì chỉ giới thiệu sản phẩm.
