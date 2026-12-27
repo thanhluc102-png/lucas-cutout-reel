@@ -1,8 +1,8 @@
-- **Dữ liệu còn rất mỏng:** mọi bài đều có đúng 1 comment (có thể là comment tự động), reaction chỉ 0–2, share bằng 0. Các quy tắc dưới đây chỉ là xu hướng sơ bộ, cần A/B test thêm.
-- **Ưu tiên nhóm sạc/cáp cho laptop và đa thiết bị.** Mọi bài đạt điểm 4–5 đều thuộc nhóm này: sạc nhiều MacBook, cáp dài, gom sạc giảm nặng balo, gọn dây đầu giường. Túi chống nước cũng có tín hiệu nhẹ.
-- **Hook phải có chi tiết cụ thể, đo được:** nêu thiết bị thật (MacBook, laptop), con số ("hai máy – một cục sạc") hoặc hệ quả rõ ràng ("phải kê sát ổ điện"). Tránh than chung chung kiểu "rối cả bàn", "lộn xộn".
-- **Dùng cấu trúc nghịch lý "X mà vẫn Y":** "Cáp xịn mà ngắn cũn", "Mưa nhẹ thôi mà laptop ướt". Sự trái ngược tạo tò mò tốt hơn câu hỏi nỗi đau đơn thuần.
-- **Tránh mở đầu "Đi công tác mà…" lặp lại.** Mẫu này đã dùng 5 lần và hầu hết chỉ đạt điểm 3. Nhóm bàn phím, iPad, túi du lịch cũng chưa có tương tác, nên giảm tần suất hoặc đổi góc tiếp cận.
-- **Đổi emoji, bỏ lạm dụng 😩.** Emoji này xuất hiện ở gần một nửa số hook mà không giúp tăng điểm. Nên chọn emoji gắn với vật thể (🔋 🌧️ 💻) hoặc bỏ hẳn.
-- **Chủ động kích thích share (hiện đang bằng 0):** thêm CTA như "Tag đứa bạn hay mượn sạc của bạn", hoặc kịch bản tình huống cặp đôi/đồng nghiệp dùng chung sạc để người xem gửi cho nhau.
-- **Kích thích comment thật bằng câu hỏi lựa chọn ở cuối:** ví dụ "Bạn đang mang mấy cục sạc? Comment số!" thay vì chỉ giới thiệu sản phẩm.
+- **Dữ liệu còn rất mỏng**: điểm chỉ dao động 3–5, Shares luôn bằng 0, Comments luôn bằng 1 (có thể là comment của chính page). Coi các kết luận dưới đây là giả thuyết cần test thêm, chưa phải quy luật chắc chắn.
+- **Ưu tiên hook có nghịch lý hoặc tương phản "X mà Y"**: "Cáp xịn mà ngắn cũn…" (5đ), "Mưa nhẹ thôi mà laptop ướt?" (4đ). Sự trớ trêu dễ khiến người xem thả cảm xúc hơn một câu than phiền chung chung.
+- **Cài con số và tên thiết bị cụ thể**, ví dụ "Hai MacBook… một cục sạc" (5đ). Viết tình huống rõ người, rõ máy, rõ hoàn cảnh, tránh kiểu mô tả chung "đồ lộn xộn", "rối cả bàn".
+- **Nhóm sạc, cáp, pin cho tương tác nhỉnh hơn** (sạc đa cổng, cáp dài, giảm số cục sạc mang theo). Nhóm bàn phím gaming, bút iPad, ốp iPad và túi phân loại đồ công tác chỉ đạt điểm sàn (3đ), nên giảm tần suất hoặc đổi góc tiếp cận.
+- **Tránh lặp lại một hook**: "Ba cục sạc, ba sợi dây, rối cả bàn" đăng 2 lần đều chỉ 3đ. Mỗi reel cần một bối cảnh mới (đầu giường, quán cà phê, sân bay, phòng họp…).
+- **Thêm lời kêu gọi chia sẻ ở cuối** vì Shares đang bằng 0, ví dụ "Tag đứa bạn hay quên sạc", "Gửi cho đồng nghiệp hay mượn cáp". Đây là cách kéo điểm nhanh nhất do Share có trọng số ×5.
+- **Đa dạng emoji, bớt lạm dụng 😩**: emoji này xuất hiện ở hơn nửa số hook mà không giúp tăng điểm. Nên dùng emoji khớp với tình huống (🔋, 🌧️, ⚡) hoặc đặt emoji ở cuối câu chốt.
+- **Giữ hook dạng câu hỏi ngắn dưới 12 chữ**, nêu nỗi đau trước rồi đưa giải pháp ngay sau 1–2 giây đầu. Kết thúc bằng một câu hỏi mở để kích thích bình luận thật, ví dụ "Bạn đang mang mấy cục sạc?".
