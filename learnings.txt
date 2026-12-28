@@ -1,8 +1,8 @@
-- **Dữ liệu còn rất mỏng**: điểm chỉ dao động 3–5, Shares luôn bằng 0, Comments luôn bằng 1 (có thể là comment của chính page). Coi các kết luận dưới đây là giả thuyết cần test thêm, chưa phải quy luật chắc chắn.
-- **Ưu tiên hook có nghịch lý hoặc tương phản "X mà Y"**: "Cáp xịn mà ngắn cũn…" (5đ), "Mưa nhẹ thôi mà laptop ướt?" (4đ). Sự trớ trêu dễ khiến người xem thả cảm xúc hơn một câu than phiền chung chung.
-- **Cài con số và tên thiết bị cụ thể**, ví dụ "Hai MacBook… một cục sạc" (5đ). Viết tình huống rõ người, rõ máy, rõ hoàn cảnh, tránh kiểu mô tả chung "đồ lộn xộn", "rối cả bàn".
-- **Nhóm sạc, cáp, pin cho tương tác nhỉnh hơn** (sạc đa cổng, cáp dài, giảm số cục sạc mang theo). Nhóm bàn phím gaming, bút iPad, ốp iPad và túi phân loại đồ công tác chỉ đạt điểm sàn (3đ), nên giảm tần suất hoặc đổi góc tiếp cận.
-- **Tránh lặp lại một hook**: "Ba cục sạc, ba sợi dây, rối cả bàn" đăng 2 lần đều chỉ 3đ. Mỗi reel cần một bối cảnh mới (đầu giường, quán cà phê, sân bay, phòng họp…).
-- **Thêm lời kêu gọi chia sẻ ở cuối** vì Shares đang bằng 0, ví dụ "Tag đứa bạn hay quên sạc", "Gửi cho đồng nghiệp hay mượn cáp". Đây là cách kéo điểm nhanh nhất do Share có trọng số ×5.
-- **Đa dạng emoji, bớt lạm dụng 😩**: emoji này xuất hiện ở hơn nửa số hook mà không giúp tăng điểm. Nên dùng emoji khớp với tình huống (🔋, 🌧️, ⚡) hoặc đặt emoji ở cuối câu chốt.
-- **Giữ hook dạng câu hỏi ngắn dưới 12 chữ**, nêu nỗi đau trước rồi đưa giải pháp ngay sau 1–2 giây đầu. Kết thúc bằng một câu hỏi mở để kích thích bình luận thật, ví dụ "Bạn đang mang mấy cục sạc?".
+- **Lưu ý độ tin cậy:** Chênh lệch giữa các reel rất nhỏ (Score 3–5, 0 share, comment luôn = 1). Coi các gợi ý dưới đây là giả thuyết để thử tiếp, chưa phải quy luật chắc chắn.
+- **Ưu tiên nhóm sạc/cáp đa thiết bị:** Hai reel cao nhất (Score 5) đều về sạc và cáp: "Hai MacBook hết pin, chỉ mang một cục sạc?" và "Cáp xịn mà ngắn cũn, laptop phải kê sát ổ điện?". Củ sạc nhiều cổng và cáp dài là hướng nên khai thác trước.
+- **Hook cụ thể, có số và tên thiết bị:** Viết kiểu "hai MacBook", "ba cục sạc", "kê sát ổ điện". Tránh câu chung chung như "balo lộn xộn", "đồ nhét lung tung" (chỉ đạt Score 3).
+- **Dùng mâu thuẫn bất ngờ:** Cấu trúc "X xịn mà vẫn Y" hoặc "chỉ một món mà đủ cho cả hai" tạo tò mò tốt hơn câu than phiền đơn thuần.
+- **Không lặp hook cũ:** Chủ đề "mưa, laptop ướt" đã dùng 4 lần và vẫn quanh Score 3–4. Đổi góc nhìn hoặc tạm dừng chủ đề này.
+- **Hạn chế ngách hẹp:** Bàn phím gaming, bút iPad, ốp iPad đều chỉ đạt Score 3. Nếu vẫn làm, gắn với nỗi đau phổ biến hơn như đi làm hay đi học.
+- **Chủ động tạo lý do share (đang = 0):** Kết reel bằng lời kêu gọi kiểu "Tag đứa bạn đi công tác mang 3 cục sạc" hoặc "Lưu lại trước chuyến đi tới". Nên đưa thêm mẹo hữu ích hoặc so sánh trước/sau để người xem muốn chia sẻ.
+- **Kích thích comment thật:** Đặt câu hỏi lựa chọn ở cuối, ví dụ "Bạn đang mang mấy cục sạc? Comment số!". Lý do: comment hiện có thể chỉ là comment của chính page.
