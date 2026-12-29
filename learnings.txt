@@ -1,8 +1,8 @@
-- **Lưu ý độ tin cậy:** Chênh lệch giữa các reel rất nhỏ (Score 3–5, 0 share, comment luôn = 1). Coi các gợi ý dưới đây là giả thuyết để thử tiếp, chưa phải quy luật chắc chắn.
-- **Ưu tiên nhóm sạc/cáp đa thiết bị:** Hai reel cao nhất (Score 5) đều về sạc và cáp: "Hai MacBook hết pin, chỉ mang một cục sạc?" và "Cáp xịn mà ngắn cũn, laptop phải kê sát ổ điện?". Củ sạc nhiều cổng và cáp dài là hướng nên khai thác trước.
-- **Hook cụ thể, có số và tên thiết bị:** Viết kiểu "hai MacBook", "ba cục sạc", "kê sát ổ điện". Tránh câu chung chung như "balo lộn xộn", "đồ nhét lung tung" (chỉ đạt Score 3).
-- **Dùng mâu thuẫn bất ngờ:** Cấu trúc "X xịn mà vẫn Y" hoặc "chỉ một món mà đủ cho cả hai" tạo tò mò tốt hơn câu than phiền đơn thuần.
-- **Không lặp hook cũ:** Chủ đề "mưa, laptop ướt" đã dùng 4 lần và vẫn quanh Score 3–4. Đổi góc nhìn hoặc tạm dừng chủ đề này.
-- **Hạn chế ngách hẹp:** Bàn phím gaming, bút iPad, ốp iPad đều chỉ đạt Score 3. Nếu vẫn làm, gắn với nỗi đau phổ biến hơn như đi làm hay đi học.
-- **Chủ động tạo lý do share (đang = 0):** Kết reel bằng lời kêu gọi kiểu "Tag đứa bạn đi công tác mang 3 cục sạc" hoặc "Lưu lại trước chuyến đi tới". Nên đưa thêm mẹo hữu ích hoặc so sánh trước/sau để người xem muốn chia sẻ.
-- **Kích thích comment thật:** Đặt câu hỏi lựa chọn ở cuối, ví dụ "Bạn đang mang mấy cục sạc? Comment số!". Lý do: comment hiện có thể chỉ là comment của chính page.
+- Dữ liệu còn rất mỏng (score 3–5, 0 share, comment luôn = 1, có thể là comment ghim của page), nên chỉ coi đây là xu hướng tham khảo và cần tiếp tục thử nghiệm.
+- Ưu tiên hook có con số và thiết bị cụ thể, ví dụ "Hai MacBook hết pin, chỉ mang một cục sạc?" hay "Ra đường mang ba cục sạc cồng kềnh?". Đây là nhóm đạt score cao nhất.
+- Dùng cấu trúc tương phản "X mà Y" để chạm đúng điểm khó chịu, ví dụ "Cáp xịn mà ngắn cũn…" (score 5) hay "Mưa nhẹ thôi mà laptop ướt?" (score 4).
+- Ưu tiên nhóm sạc đa cổng, sạc gộp và cáp dài cho dân dùng nhiều thiết bị hoặc đi công tác. Nhóm sạc/cáp đang nhỉnh hơn túi, balo, ốp hay phụ kiện iPad.
+- Tránh hook chung chung như "balo lộn xộn", "cáp rối", "đồ sạch lẫn đồ bẩn", "ốp dày cui". Nhóm này đều chỉ đạt score tối thiểu là 3.
+- Không lặp lại nguyên văn hook cũ. Chủ đề "mưa bất chợt, laptop ướt sũng" đã đăng 2–3 lần và tương tác bị bão hòa, cần đổi góc nhìn hoặc thêm chi tiết mới.
+- Emoji không tạo khác biệt, nên giữ tối đa 1 cái ở cuối hook và dồn sức vào nội dung cụ thể.
+- Đang 0 share và gần như 0 comment thật, nên cuối reel cần CTA gợi tương tác: hỏi trải nghiệm ("Bạn đang mang mấy cục sạc?"), rủ tag bạn đi công tác cùng, hoặc mời share cho người hay quên cáp.
