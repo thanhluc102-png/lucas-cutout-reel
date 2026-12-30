@@ -1,8 +1,8 @@
-- Dữ liệu còn rất mỏng (score 3–5, 0 share, comment luôn = 1, có thể là comment ghim của page), nên chỉ coi đây là xu hướng tham khảo và cần tiếp tục thử nghiệm.
-- Ưu tiên hook có con số và thiết bị cụ thể, ví dụ "Hai MacBook hết pin, chỉ mang một cục sạc?" hay "Ra đường mang ba cục sạc cồng kềnh?". Đây là nhóm đạt score cao nhất.
-- Dùng cấu trúc tương phản "X mà Y" để chạm đúng điểm khó chịu, ví dụ "Cáp xịn mà ngắn cũn…" (score 5) hay "Mưa nhẹ thôi mà laptop ướt?" (score 4).
-- Ưu tiên nhóm sạc đa cổng, sạc gộp và cáp dài cho dân dùng nhiều thiết bị hoặc đi công tác. Nhóm sạc/cáp đang nhỉnh hơn túi, balo, ốp hay phụ kiện iPad.
-- Tránh hook chung chung như "balo lộn xộn", "cáp rối", "đồ sạch lẫn đồ bẩn", "ốp dày cui". Nhóm này đều chỉ đạt score tối thiểu là 3.
-- Không lặp lại nguyên văn hook cũ. Chủ đề "mưa bất chợt, laptop ướt sũng" đã đăng 2–3 lần và tương tác bị bão hòa, cần đổi góc nhìn hoặc thêm chi tiết mới.
-- Emoji không tạo khác biệt, nên giữ tối đa 1 cái ở cuối hook và dồn sức vào nội dung cụ thể.
-- Đang 0 share và gần như 0 comment thật, nên cuối reel cần CTA gợi tương tác: hỏi trải nghiệm ("Bạn đang mang mấy cục sạc?"), rủ tag bạn đi công tác cùng, hoặc mời share cho người hay quên cáp.
+- **Lưu ý dữ liệu:** Mẫu rất nhỏ, chênh lệch chỉ 0–2 reaction, comment luôn bằng 1 và chưa có share nào. Cùng một hook "Mưa bất chợt…" từng đạt cả 3 lẫn 4 điểm, nên các xu hướng dưới đây chỉ để tham khảo. Ưu tiên tạo hook kích thích share và comment thật.
+- **Hook hiệu quả nhất (5 điểm)** có tình huống cụ thể kèm con số hoặc thiết bị rõ ràng: "Hai MacBook hết pin, chỉ mang một cục sạc?". Hãy nêu đích danh thiết bị và số lượng (2 máy, 3 cục sạc, 1 sợi cáp).
+- **Dùng cấu trúc tương phản "X mà Y"** để chạm đúng nỗi bực, ví dụ "Cáp xịn mà ngắn cũn, laptop phải kê sát ổ điện?" (5 điểm).
+- **Dùng hình ảnh so sánh đời thường, dễ hình dung**, như "dày cui, cầm như cục gạch" hay "rối tung" (4 điểm). Tránh mô tả chung chung.
+- **Ưu tiên sản phẩm sạc, cáp, sạc dự phòng đa cổng** cho dân văn phòng và người hay đi công tác, nhắm vào nỗi đau mang nhiều cục sạc, balo nặng, dây rối. Nhóm này luôn đạt 4–5 điểm.
+- **Hạn chế hook chung chung, thiếu chi tiết** như "balo nhét đồ lộn xộn", "bàn phím to quá", "quên cáp ở nhà". Các hook này đều chỉ đạt 3 điểm.
+- **Phụ kiện iPad (ốp phím, dán viết) và tẩu sạc xe đang yếu** (đều 3 điểm). Nếu vẫn làm, cần thêm con số hoặc tương phản mạnh. Chủ đề laptop ướt mưa cho kết quả lẫn lộn (3–4 điểm), không nên lặp lại nhiều.
+- **Cuối caption hoặc reel luôn có lời kêu gọi share hoặc comment**, ví dụ "Tag đứa bạn mang 3 cục sạc", "Bạn đang dùng mấy sợi cáp? Comment số". Mục tiêu là phá mức 0 share.
