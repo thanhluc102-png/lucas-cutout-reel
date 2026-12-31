@@ -1,8 +1,8 @@
-- **Lưu ý dữ liệu:** Mẫu rất nhỏ, chênh lệch chỉ 0–2 reaction, comment luôn bằng 1 và chưa có share nào. Cùng một hook "Mưa bất chợt…" từng đạt cả 3 lẫn 4 điểm, nên các xu hướng dưới đây chỉ để tham khảo. Ưu tiên tạo hook kích thích share và comment thật.
-- **Hook hiệu quả nhất (5 điểm)** có tình huống cụ thể kèm con số hoặc thiết bị rõ ràng: "Hai MacBook hết pin, chỉ mang một cục sạc?". Hãy nêu đích danh thiết bị và số lượng (2 máy, 3 cục sạc, 1 sợi cáp).
-- **Dùng cấu trúc tương phản "X mà Y"** để chạm đúng nỗi bực, ví dụ "Cáp xịn mà ngắn cũn, laptop phải kê sát ổ điện?" (5 điểm).
-- **Dùng hình ảnh so sánh đời thường, dễ hình dung**, như "dày cui, cầm như cục gạch" hay "rối tung" (4 điểm). Tránh mô tả chung chung.
-- **Ưu tiên sản phẩm sạc, cáp, sạc dự phòng đa cổng** cho dân văn phòng và người hay đi công tác, nhắm vào nỗi đau mang nhiều cục sạc, balo nặng, dây rối. Nhóm này luôn đạt 4–5 điểm.
-- **Hạn chế hook chung chung, thiếu chi tiết** như "balo nhét đồ lộn xộn", "bàn phím to quá", "quên cáp ở nhà". Các hook này đều chỉ đạt 3 điểm.
-- **Phụ kiện iPad (ốp phím, dán viết) và tẩu sạc xe đang yếu** (đều 3 điểm). Nếu vẫn làm, cần thêm con số hoặc tương phản mạnh. Chủ đề laptop ướt mưa cho kết quả lẫn lộn (3–4 điểm), không nên lặp lại nhiều.
-- **Cuối caption hoặc reel luôn có lời kêu gọi share hoặc comment**, ví dụ "Tag đứa bạn mang 3 cục sạc", "Bạn đang dùng mấy sợi cáp? Comment số". Mục tiêu là phá mức 0 share.
+- Dữ liệu còn rất mỏng (Shares = 0, Comments luôn = 1, chênh lệch chỉ 1–2 reaction), nên các kết luận dưới đây chỉ là xu hướng tạm thời. Ưu tiên kêu gọi share/tag để lấy thêm dữ liệu.
+- Hook tốt nhất (Score 5) nêu nỗi đau kỹ thuật cụ thể, có tên thiết bị và giới hạn rõ ràng. Ví dụ: "Tẩu sạc xe không kéo nổi MacBook?", "Hai MacBook hết pin, chỉ mang một cục sạc?", "Cáp ngắn cũn, laptop phải kê sát ổ điện?" → Hãy viết theo công thức "thiết bị xịn + bất lực vì phụ kiện yếu".
+- Sản phẩm nên ưu tiên là nhóm sạc/nguồn cho laptop: củ sạc công suất cao nhiều cổng, tẩu sạc ô tô PD, cáp dài, sạc dự phòng mỏng.
+- Hook khá (Score 4) đánh vào cảm giác cồng kềnh, nặng nề, ví dụ "ba cục sạc cồng kềnh", "dày cui như cục gạch", "balo nặng vì sạc lẫn pin". Nên kết hợp với con số cụ thể (3 cục → 1 cục, gram, W).
+- Nên tránh hook chung chung kiểu "rối dây", "balo lộn xộn", "vali lỉnh kỉnh", "lo mất hộ chiếu". Ngách iPad (ốp, bàn phím, viết trơn) cũng đều chỉ đạt Score 3.
+- Chủ đề "mưa ướt laptop" đã lặp 4 lần với kết quả lẹt đẹt (3–4 điểm). Nên tạm ngưng, hoặc chỉ dùng lại khi đổi góc nhìn mới.
+- Cách viết: một câu hỏi ngắn dưới 12 chữ, có danh từ cụ thể (MacBook, W, mét, số cổng). Hạn chế lạm dụng emoji 😩; nên dùng 😤 hoặc 🔋 cho nỗi đau kỹ thuật.
+- Kết reel nên có CTA kích share/tag, ví dụ "Tag đứa bạn hay mượn sạc", "Share cho team đi công tác", vì Shares có trọng số cao nhất mà hiện vẫn bằng 0.
